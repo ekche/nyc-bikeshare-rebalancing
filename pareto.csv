@@ -1,0 +1,2280 @@
+side,station,bikes,station_rank,cumulative_pct
+drained,"W 43 St & 10 Ave",1541,1,0.9
+drained,"Riverside Blvd & W 67 St",1359,2,1.6
+drained,"W 59 St & 10 Ave",1352,3,2.4
+drained,"E 10 St & Ave A",1324,4,3.1
+drained,"E 6 St & Ave B",1248,5,3.8
+drained,"FDR Drive & E 35 St",1240,6,4.5
+drained,"W 44 St & 11 Ave",1196,7,5.1
+drained,"E 2 St & Ave B",1098,8,5.7
+drained,"E 13 St & Ave A",1031,9,6.3
+drained,"Grand St & Samuel Dickstein Plaza",1009,10,6.9
+drained,"1 Ave & E 6 St",980,11,7.4
+drained,"E 2 St & Ave C",959,12,8.0
+drained,"E 11 St & Ave B",952,13,8.5
+drained,"E 7 St & Ave B",944,14,9.0
+drained,"12 Ave & W 40 St",917,15,9.5
+drained,"E 2 St & Ave A",886,16,10.0
+drained,"Suffolk St & Stanton St",880,17,10.5
+drained,"E 20 St & FDR Dr",841,18,11.0
+drained,"Driggs Ave & N Henry St",831,19,11.4
+drained,"1 Ave & E 78 St",829,20,11.9
+drained,"W 50 St & 10 Ave",826,21,12.3
+drained,"E 5 St & Ave C",812,22,12.8
+drained,"1 Ave & E 18 St",808,23,13.2
+drained,"11 Ave & W 41 St",773,24,13.7
+drained,"E 20 St & 2 Ave",772,25,14.1
+drained,"E 11 St & 1 Ave",771,26,14.5
+drained,"St Marks Pl & 1 Ave",753,27,14.9
+drained,"E 5 St & Ave A",731,28,15.3
+drained,"Ave A & E 11 St",730,29,15.8
+drained,"E 9 St & Ave C",721,30,16.2
+drained,"E 74 St & 1 Ave",683,31,16.5
+drained,"India St Pier",683,32,16.9
+drained,"9 Ave & W 22 St",682,33,17.3
+drained,"W 10 St & Washington St",681,34,17.7
+drained,"E 6 St & 2 Ave",679,35,18.0
+drained,"Willoughby Ave & Hall St",673,36,18.4
+drained,"W 54 St & 11 Ave",667,37,18.8
+drained,"Rivington St & Ridge St",666,38,19.2
+drained,"E 7 St & Ave A",663,39,19.5
+drained,"W 47 St & 9 Ave",642,40,19.9
+drained,"E 13 St & 2 Ave",639,41,20.2
+drained,"St Marks Pl & 2 Ave",636,42,20.6
+drained,"E 14 St & Ave B",629,43,20.9
+drained,"McGuinness Blvd & Eagle St",625,44,21.3
+drained,"E 85 St & York Ave",622,45,21.6
+drained,"W 64 St & Thelonious Monk Circle",619,46,22.0
+drained,"E 81 St & York Ave",612,47,22.3
+drained,"Ave D & E 3 St",609,48,22.6
+drained,"West End Ave & W 60 St",604,49,23.0
+drained,"Amsterdam Ave & W 73 St",589,50,23.3
+drained,"Amsterdam Ave & W 79 St",585,51,23.6
+drained,"Riverside Dr & W 82 St",577,52,24.0
+drained,"E 3 St & 1 Ave",576,53,24.3
+drained,"Nassau Ave & Russell St",573,54,24.6
+drained,"E 33 St & 1 Ave",572,55,24.9
+drained,"E 22 St & 2 Ave",571,56,25.2
+drained,"W 106 St & Central Park W",567,57,25.5
+drained,"W 89 St & Columbus Ave",567,58,25.9
+drained,"W 76 St & Columbus Ave",550,59,26.2
+drained,"Allen St & Hester St",545,60,26.5
+drained,"1 Ave & E 16 St",544,61,26.8
+drained,"E 17 St & 2 Ave",543,62,27.1
+drained,"Columbus Ave & W 72 St",541,63,27.4
+drained,"E 7 St & Ave C",541,64,27.7
+drained,"Henry St & Grand St",536,65,28.0
+drained,"Ave C & E 16 St",534,66,28.3
+drained,"Riverside Dr & W 72 St",529,67,28.6
+drained,"Central Park W & W 91 St",527,68,28.8
+drained,"E 91 St & 2 Ave",521,69,29.1
+drained,"E 12 St & Ave C",517,70,29.4
+drained,"E 6 St & Ave D",512,71,29.7
+drained,"3 Ave & E 82 St",509,72,30.0
+drained,"W 70 St & Amsterdam Ave",508,73,30.3
+drained,"Central Park W & W 72 St",502,74,30.5
+drained,"11 Ave & W 59 St",500,75,30.8
+drained,"E 4 St & Ave B",499,76,31.1
+drained,"Central Park W & W 97 St",491,77,31.4
+drained,"Nassau Ave & Newell St",490,78,31.6
+drained,"Calyer St & West St",481,79,31.9
+drained,"S 4 St & Roebling St",480,80,32.2
+drained,"Pier 61 at Chelsea Piers",479,81,32.4
+drained,"W 20 St & 8 Ave",479,82,32.7
+drained,"Clinton St & Grand St",475,83,33.0
+drained,"E 10 St & 2 Ave",471,84,33.2
+drained,"E 31 St & 3 Ave",471,85,33.5
+drained,"W 22 St & 8 Ave",467,86,33.8
+drained,"Emerson Pl & Myrtle Ave",466,87,34.0
+drained,"Stagg St & Union Ave",466,88,34.3
+drained,"W 56 St & 10 Ave",461,89,34.5
+drained,"Broadway & Berry St",456,90,34.8
+drained,"W 100 St & Broadway",455,91,35.0
+drained,"Greenwich St & Perry St",453,92,35.3
+drained,"Ave D & E 8 St",446,93,35.5
+drained,"Clinton St & Union St",444,94,35.8
+drained,"Clinton Ave & Myrtle Ave",439,95,36.0
+drained,"Columbus Ave & W 95 St",436,96,36.3
+drained,"E 25 St & 2 Ave",426,97,36.5
+drained,"E 23 St & FDR Dr",421,98,36.7
+drained,"Amsterdam Ave & W 82 St",418,99,37.0
+drained,"Bayard St & Leonard St",418,100,37.2
+drained,"Market St & Henry St",418,101,37.4
+drained,"Carroll St & Columbia St",417,102,37.7
+drained,"Bialystoker Pl & Delancey St",415,103,37.9
+drained,"W 100 St & Manhattan Ave",412,104,38.1
+drained,"W 54 St & 9 Ave",406,105,38.3
+drained,"W 87 St & West End Ave",405,106,38.6
+drained,"Riverside Dr & W 91 St",402,107,38.8
+drained,"E 88 St & 1 Ave",399,108,39.0
+drained,"7 Ave S & Bleecker St",398,109,39.2
+drained,"Adelphi St & Myrtle Ave",397,110,39.5
+drained,"Cherry St",395,111,39.7
+drained,"E 75 St & 3 Ave",395,112,39.9
+drained,"W 84 St & Amsterdam Ave",395,113,40.1
+drained,"Central Park W & W 85 St",394,114,40.3
+drained,"W 82 St & Central Park W",390,115,40.5
+drained,"Washington St & Barrow St",380,116,40.8
+drained,"S 5 Pl & S 5 St",379,117,41.0
+drained,"Stanton St & Norfolk St",379,118,41.2
+drained,"E 80 St & 2 Ave",378,119,41.4
+drained,"46 Ave & 5 St",377,120,41.6
+drained,"2 Ave & E 29 St",376,121,41.8
+drained,"2 Ave & E 31 St",372,122,42.0
+drained,"Broadway & Kent Ave",372,123,42.2
+drained,"E 11 St & 3 Ave",371,124,42.4
+drained,"Eagle St & Manhattan Ave",371,125,42.6
+drained,"E 4 St & 2 Ave",369,126,42.8
+drained,"Clermont Ave & Lafayette Ave",367,127,43.0
+drained,"Clinton St & Cherry St",366,128,43.2
+drained,"E 1 St & 1 Ave",366,129,43.4
+drained,"Columbia St & Rivington St",364,130,43.6
+drained,"1 Ave & E 38 St",362,131,43.8
+drained,"W 53 St & 10 Ave",360,132,44.0
+drained,"W 78 St & Broadway",359,133,44.2
+drained,"E 14 St & 1 Ave",358,134,44.4
+drained,"W 47 St & 10 Ave",355,135,44.6
+drained,"Driggs Ave & S 2 St",352,136,44.8
+drained,"W 4 St & 7 Ave S",349,137,45.0
+drained,"1 Pl & Clinton St",347,138,45.2
+drained,"Greenwich Ave & Charles St",347,139,45.4
+drained,"Washington Ave & Park Pl",347,140,45.6
+drained,"E 12 St & 3 Ave",345,141,45.8
+drained,"Central Park W & W 103 St",344,142,46.0
+drained,"W 87 St & Amsterdam Ave",344,143,46.2
+drained,"Ave A & E 14 St",342,144,46.4
+drained,"Lewis Ave & Greene Ave",342,145,46.6
+drained,"Riverside Dr & W 78 St",342,146,46.8
+drained,"New York Ave & St Marks Ave",341,147,46.9
+drained,"W 12 St & Hudson St",341,148,47.1
+drained,"Scholes St & Manhattan Ave",340,149,47.3
+drained,"Bedford Ave & S 9 St",339,150,47.5
+drained,"Thompson St & Bleecker St",339,151,47.7
+drained,"Carmine St & 6 Ave",337,152,47.9
+drained,"W 90 St & Amsterdam Ave",335,153,48.1
+drained,"Amsterdam Ave & W 66 St",331,154,48.3
+drained,"W 52 St & 11 Ave",331,155,48.4
+drained,"1 St & 6 Ave",330,156,48.6
+drained,"Ave D & E 12 St",329,157,48.8
+drained,"India St & Manhattan Ave",329,158,49.0
+drained,"E 82 St & East End Ave",328,159,49.2
+drained,"Lewis Ave & Madison St",327,160,49.3
+drained,"E 89 St & 3 Ave",326,161,49.5
+drained,"Lafayette Ave & St James Pl",326,162,49.7
+drained,"West End Ave & W 107 St",324,163,49.9
+drained,"Rutgers St & Henry St",323,164,50.1
+drained,"W 25 St & 9 Ave",323,165,50.2
+drained,"Montague St & Hicks St",322,166,50.4
+drained,"Banker St & Meserole Ave",320,167,50.6
+drained,"Meserole Ave & Manhattan Ave",320,168,50.8
+drained,"1 Ave & E 62 St",315,169,51.0
+drained,"W 46 St & 11 Ave",313,170,51.1
+drained,"Bedford Ave & Bergen St",311,171,51.3
+drained,"Central Park W & W 76 St",311,172,51.5
+drained,"E 81 St & Park Ave",311,173,51.6
+drained,"Orchard St & Grand St",306,174,51.8
+drained,"Washington Park",306,175,52.0
+drained,"2 Ave & E 72 St",300,176,52.2
+drained,"Franklin Ave & St Marks Ave",300,177,52.3
+drained,"E 26 St & 3 Ave",296,178,52.5
+drained,"Fulton St & Waverly Ave",294,179,52.6
+drained,"6 Ave & 21 St",292,180,52.8
+drained,"W 106 St & Amsterdam Ave",292,181,53.0
+drained,"Bank St & Washington St",290,182,53.1
+drained,"E 2 St & 2 Ave",290,183,53.3
+drained,"Riverside Dr & W 104 St",290,184,53.5
+drained,"Frederick Douglass Blvd & W 117 St",289,185,53.6
+drained,"President St & Henry St",287,186,53.8
+drained,"Sterling Pl & New York Ave",287,187,53.9
+drained,"Allen St & Stanton St",286,188,54.1
+drained,"W 104 St & Amsterdam Ave",285,189,54.2
+drained,"3 Ave & E 72 St",282,190,54.4
+drained,"Marcy Ave & Gates Ave",282,191,54.6
+drained,"Putnam Ave & Throop Ave",279,192,54.7
+drained,"Underhill Ave & Pacific St",279,193,54.9
+drained,"Allen St & Rivington St",277,194,55.0
+drained,"E 84 St & 1 Ave",276,195,55.2
+drained,"Greenwich St & Christopher St",276,196,55.3
+drained,"Catherine St & Monroe St",272,197,55.5
+drained,"Monroe St & Marcus Garvey Blvd",272,198,55.6
+drained,"Franklin Ave & Quincy St",270,199,55.8
+drained,"Classon Ave & St Marks Ave",268,200,55.9
+drained,"Clark St & Henry St",267,201,56.1
+drained,"Perry St & Bleecker St",267,202,56.2
+drained,"W 110 St & Amsterdam Ave",266,203,56.4
+drained,"Monroe St & Tompkins Ave",262,204,56.5
+drained,"W 74 St & Columbus Ave",262,205,56.7
+drained,"Central Park W & W 68 St",261,206,56.8
+drained,"Henry St & Degraw St",261,207,57.0
+drained,"W 44 St & 9 Ave",260,208,57.1
+drained,"Monitor St & Meeker Ave",258,209,57.2
+drained,"Leonard St & Maujer St",257,210,57.4
+drained,"6 Ave & 12 St",255,211,57.5
+drained,"Frederick Douglass Blvd & W 115 St",255,212,57.7
+drained,"Perry St & Greenwich Ave",255,213,57.8
+drained,"S 4 St & Rodney St",254,214,58.0
+drained,"Kent Ave & Division Ave",252,215,58.1
+drained,"Lewis Ave & Kosciuszko St",252,216,58.2
+drained,"South St & Pike St",252,217,58.4
+drained,"Wilson Ave & Troutman St",252,218,58.5
+drained,"Greene Ave & Throop Ave",251,219,58.6
+drained,"West End Ave & W 94 St",251,220,58.8
+drained,"55 Ave & Center Blvd",250,221,58.9
+drained,"Congress St & Clinton St",248,222,59.1
+drained,"31 Ave & 34 St",247,223,59.2
+drained,"Ave D & E 10 St",247,224,59.3
+drained,"Graham Ave & Grand St",247,225,59.5
+drained,"E 93 St & 2 Ave",241,226,59.6
+drained,"Johnson St & Gold St",241,227,59.7
+drained,"Prospect Pl & Underhill Ave",240,228,59.9
+drained,"Brooklyn Ave & Prospect Pl",239,229,60.0
+drained,"W 84 St & Columbus Ave",239,230,60.1
+drained,"Pulaski St & Throop Ave",237,231,60.3
+drained,"E 84 St & Park Ave",236,232,60.4
+drained,"Lorimer St & Calyer St",235,233,60.5
+drained,"W 107 St & Columbus Ave",235,234,60.7
+drained,"Bank St & Hudson St",234,235,60.8
+drained,"E 78 St & 2 Ave",234,236,60.9
+drained,"Prospect Pl & Nostrand Ave",234,237,61.1
+drained,"Columbus Ave & W 59 St",233,238,61.2
+drained,"Grand Ave & Bergen St",232,239,61.3
+drained,"West Thames St",232,240,61.4
+drained,"Madison St & Evergreen Ave",231,241,61.6
+drained,"W 67 St & Broadway",231,242,61.7
+drained,"E 89 St & York Ave",230,243,61.8
+drained,"Fulton St & Irving Pl",230,244,62.0
+drained,"W 11 St & 6 Ave",230,245,62.1
+drained,"Barrow St & Hudson St",226,246,62.2
+drained,"Garfield Pl & 8 Ave",225,247,62.3
+drained,"1 Ave & E 94 St",222,248,62.5
+drained,"Central Ave & Woodbine St",222,249,62.6
+drained,"Norfolk St & Broome St",222,250,62.7
+drained,"S 4 St & Wythe Ave",221,251,62.8
+drained,"21 Ave & Crescent St",220,252,62.9
+drained,"Bushwick Ave & Harman St",220,253,63.1
+drained,"Central Park North & Adam Clayton Powell Blvd",219,254,63.2
+drained,"Richardson St & N Henry St",219,255,63.3
+drained,"Driggs Ave & Lorimer St",218,256,63.4
+drained,"Hope St & Union Ave",217,257,63.6
+drained,"Congress St & Hicks St",215,258,63.7
+drained,"48 Ave & 41 St",213,259,63.8
+drained,"Engert Ave & McGuinness Blvd",213,260,63.9
+drained,"Kane St & Clinton St",213,261,64.0
+drained,"Kosciuszko St & Tompkins Ave",212,262,64.1
+drained,"Monroe St & Bedford Ave",212,263,64.3
+drained,"Central Ave & Starr St",211,264,64.4
+drained,"E Houston St & Columbia St",211,265,64.5
+drained,"Pulaski St & Marcus Garvey Blvd",211,266,64.6
+drained,"28 Ave & 44 St",210,267,64.7
+drained,"Pacific St & Classon Ave",210,268,64.8
+drained,"St Johns Pl & Washington Ave",209,269,65.0
+drained,"Jefferson Ave & Evergreen Ave",208,270,65.1
+drained,"W 63 St & Broadway",208,271,65.2
+drained,"Bergen St & Kingston Ave",207,272,65.3
+drained,"Cambridge Pl & Gates Ave",206,273,65.4
+drained,"Fulton St & Clermont Ave",206,274,65.5
+drained,"Lincoln Pl & Nostrand Ave",206,275,65.6
+drained,"Madison St & Malcolm X Blvd",206,276,65.8
+drained,"Frederick Douglass Blvd & W 112 St",205,277,65.9
+drained,"Myrtle Ave & St Edwards St",204,278,66.0
+drained,"Bushwick Ave & Forrest St",203,279,66.1
+drained,"Stockholm St & Wilson Ave",203,280,66.2
+drained,"Evergreen Ave & Noll St",201,281,66.3
+drained,"W 50 St & 9 Ave",201,282,66.4
+drained,"Grand St & Havemeyer St",200,283,66.5
+drained,"S 3 St & Bedford Ave",200,284,66.7
+drained,"Underhill Ave & Lincoln Pl",200,285,66.8
+drained,"Brooklyn Ave & Dean St",198,286,66.9
+drained,"Washington Pl & 6 Ave",198,287,67.0
+drained,"Astoria Park S & Shore Blvd",197,288,67.1
+drained,"Graham Ave & Herbert St",197,289,67.2
+drained,"34 Ave & 83 St",196,290,67.3
+drained,"31 Ave & 14 St",195,291,67.4
+drained,"Market St & Cherry St",195,292,67.5
+drained,"Macon St & Patchen Ave",194,293,67.6
+drained,"Madison St & Clinton St",194,294,67.7
+drained,"Marcy Ave & Hart St",193,295,67.9
+drained,"E 23 St & 1 Ave",192,296,68.0
+drained,"Kent St & McGuinness Blvd",192,297,68.1
+drained,"28 Ave & 35 St",190,298,68.2
+drained,"Pike St & E Broadway",190,299,68.3
+drained,"Pike St & Monroe St",189,300,68.4
+drained,"Degraw St & Smith St",187,301,68.5
+drained,"Lafayette Ave & Franklin Ave",187,302,68.6
+drained,"Sterling Pl & Classon Ave",185,303,68.7
+drained,"E 58 St & 1 Ave (NW Corner)",184,304,68.8
+drained,"Norman Ave & Leonard St",184,305,68.9
+drained,"31 Ave & Crescent St",183,306,69.0
+drained,"Crescent St & Broadway",183,307,69.1
+drained,"Greene Ave & Grandview Ave",183,308,69.2
+drained,"Menahan St & Central Ave",183,309,69.3
+drained,"43 Ave & 42 St",182,310,69.4
+drained,"Rivington St & Chrystie St",181,311,69.5
+drained,"Stanhope St & Fairview Ave",181,312,69.6
+drained,"Broadway & Madison St",180,313,69.7
+drained,"Milton St & Franklin St",179,314,69.8
+drained,"Bushwick Ave & Linden St",177,315,69.9
+drained,"Central Ave & Weirfield St",177,316,70.0
+drained,"Kingston Ave & Park Pl",177,317,70.1
+drained,"Stanton St & Chrystie St",177,318,70.2
+drained,"14 St & 7 Ave",175,319,70.3
+drained,"Knickerbocker Ave & Hancock St",175,320,70.4
+drained,"Park Pl & Franklin Ave",175,321,70.5
+drained,"Suydam St & Broadway",175,322,70.6
+drained,"Division Ave & Hooper St",174,323,70.7
+drained,"Sterling Pl & Bedford Ave",174,324,70.8
+drained,"Canal St & Rutgers St",173,325,70.9
+drained,"Greenwich Ave & 8 Ave",172,326,71.0
+drained,"Woodward Ave & Harman St",172,327,71.1
+drained,"18 St & 27 Ave",171,328,71.2
+drained,"Halsey St & Tompkins Ave",171,329,71.3
+drained,"Columbus Ave & W 103 St",170,330,71.4
+drained,"E 77 St & 3 Ave",170,331,71.4
+drained,"39 St & 50 Ave",169,332,71.5
+drained,"Crescent St & 34 Ave",168,333,71.6
+drained,"E 85 St & 3 Ave",168,334,71.7
+drained,"E 88 St & Park Ave",168,335,71.8
+drained,"Clinton St & 4 Place",167,336,71.9
+drained,"Lenox Ave & W 111 St",166,337,72.0
+drained,"Pierrepont St & Monroe Pl",166,338,72.1
+drained,"Stanton St & Mangin St",166,339,72.2
+drained,"Putnam Ave & Nostrand Ave",164,340,72.3
+drained,"W 92 St & Broadway",164,341,72.4
+drained,"11 Ave & Prospect Ave",163,342,72.5
+drained,"Cumberland St & Lafayette Ave",162,343,72.5
+drained,"Madison St & Montgomery St",162,344,72.6
+drained,"Washington Ave & Greene Ave",162,345,72.7
+drained,"50 St & Barnett Ave",160,346,72.8
+drained,"8 Ave & W 24 St",160,347,72.9
+drained,"Hancock St & Stuyvesant Ave",159,348,73.0
+drained,"Manhattan Ave & Leonard St",159,349,73.1
+drained,"43 St & 50 Ave",158,350,73.2
+drained,"Pitt St & Stanton St",158,351,73.3
+drained,"Dean St & Franklin Ave",157,352,73.3
+drained,"Lexington Ave & Stuyvesant Ave",157,353,73.4
+drained,"Monroe St & Classon Ave",157,354,73.5
+drained,"Clifton Pl & Bedford Ave",156,355,73.6
+drained,"Putnam Ave & Ralph Ave",156,356,73.7
+drained,"MacDougal St & Washington Sq",155,357,73.8
+drained,"Marcy Ave & Lafayette Ave",155,358,73.9
+drained,"Central Ave & Himrod St",153,359,73.9
+drained,"East End Ave & E 86 St",153,360,74.0
+drained,"Henry St & Remsen St",153,361,74.1
+drained,"Degraw St & Hoyt St",152,362,74.2
+drained,"Frost St & Meeker Ave",152,363,74.3
+drained,"Menahan St & Onderdonk Ave",152,364,74.4
+drained,"Bushwick Ave & Powers St",151,365,74.5
+drained,"Monroe St & Patchen Ave",151,366,74.5
+drained,"Willoughby Ave & Myrtle Ave",151,367,74.6
+drained,"19 St & 24 Ave",150,368,74.7
+drained,"Columbia St & Kane St",150,369,74.8
+drained,"Crown St & Troy Ave",150,370,74.9
+drained,"28 St & 36 Ave",149,371,75.0
+drained,"Riverside Dr & W 138 St",147,372,75.0
+drained,"Caton Ave & Bedford Ave",146,373,75.1
+drained,"Willoughby Ave & Tompkins Ave",146,374,75.2
+drained,"Broadway & W 61 St",145,375,75.3
+drained,"E 19 St & 3 Ave",145,376,75.4
+drained,"Newtown Ave & 23 St",145,377,75.4
+drained,"Prospect Park SW & 16 St",145,378,75.5
+drained,"W 26 St & 8 Ave",145,379,75.6
+drained,"N 5 St & Northside Piers",144,380,75.7
+drained,"21 St & 21 Ave",143,381,75.8
+drained,"Concord St & Bridge St",143,382,75.8
+drained,"E 68 St & 3 Ave",143,383,75.9
+drained,"Prospect Park West & 8 St",143,384,76.0
+drained,"34 Ave & 89 St",142,385,76.1
+drained,"Carroll St & Smith St",142,386,76.2
+drained,"Marcus Garvey Blvd & Macon St",142,387,76.2
+drained,"31 Ave & 30 St",141,388,76.3
+drained,"46 St & 28 Ave",141,389,76.4
+drained,"7 Ave & 22 St",141,390,76.5
+drained,"Crescent St & 30 Ave",141,391,76.5
+drained,"DeKalb Ave & Vanderbilt Ave",141,392,76.6
+drained,"Edgecombe Ave & W 141 St",141,393,76.7
+drained,"Franklin St & Dupont St",141,394,76.8
+drained,"Bushwick Ave & Dekalb Ave",140,395,76.9
+drained,"Catalpa Ave & Woodward Ave",139,396,76.9
+drained,"Jackson St & Leonard St",139,397,77.0
+drained,"Morgan Ave & Lombardy St",139,398,77.1
+drained,"Putnam Ave & Knickerbocker Ave",138,399,77.2
+drained,"W 49 St & 8 Ave",138,400,77.2
+drained,"Washington Ave & Park Ave",138,401,77.3
+drained,"30 Ave & 41 St",136,402,77.4
+drained,"Lenox Ave & W 130 St",135,403,77.5
+drained,"Lexington Ave & Patchen Ave",135,404,77.5
+drained,"Warren St & Court St",135,405,77.6
+drained,"E 103 St & 2 Ave",134,406,77.7
+drained,"Macon St & Lewis Ave",134,407,77.8
+drained,"Pacific St & Nostrand Ave",134,408,77.8
+drained,"Adam Clayton Powell Blvd & W 141 St",133,409,77.9
+drained,"Carroll St & 6 Ave",133,410,78.0
+drained,"Leonard St & Boerum St",133,411,78.1
+drained,"Nassau St & Duffield St",133,412,78.1
+drained,"W 42 St & Dyer Ave",133,413,78.2
+drained,"Lexington Ave & Classon Ave",132,414,78.3
+drained,"St Felix Ave & 61 St",132,415,78.4
+drained,"46 St & 7 Ave",131,416,78.4
+drained,"7 Ave & 41 St",131,417,78.5
+drained,"Steinway St & 21 Ave",131,418,78.6
+drained,"Carlton Ave & Dean St",130,419,78.7
+drained,"Hancock St & Malcolm X Blvd",130,420,78.7
+drained,"Jefferson Ave & Patchen Ave",130,421,78.8
+drained,"Adam Clayton Powell Blvd & W 115 St",128,422,78.9
+drained,"Fairview Ave & Linden St",128,423,78.9
+drained,"Halsey St & Ralph Ave",127,424,79.0
+drained,"Broadway & Roebling St",126,425,79.1
+drained,"E 102 St & 1 Ave",126,426,79.1
+drained,"Sullivan St & Washington Sq",126,427,79.2
+drained,"W 113 St & Broadway",126,428,79.3
+drained,"25 Ave & 41 St",125,429,79.4
+drained,"Chauncey St & Howard Ave",125,430,79.4
+drained,"Steinway St & 28 Ave",125,431,79.5
+drained,"Albany Ave & Park Pl",124,432,79.6
+drained,"Columbia St & Degraw St",124,433,79.6
+drained,"E 118 St & Madison Ave",124,434,79.7
+drained,"Kingston Ave & Montgomery St",124,435,79.8
+drained,"Adam Clayton Powell Blvd & W 138 St",123,436,79.8
+drained,"Lefferts Ave & Albany Ave",123,437,79.9
+drained,"Stuyvesant Ave & Hart St",123,438,80.0
+drained,"21 St & 31 Dr",122,439,80.0
+drained,"Carroll St & Bond St",122,440,80.1
+drained,"Schenectady Ave & President St",121,441,80.2
+drained,"Broadway & 12 St",119,442,80.2
+drained,"Onderdonk Ave & Dekalb Ave",119,443,80.3
+drained,"Lafayette Ave & Stuyvesant Ave",118,444,80.4
+drained,"Macon St & Howard Ave",118,445,80.4
+drained,"Throop Ave & Myrtle Ave",118,446,80.5
+drained,"3 St & Prospect Park West",117,447,80.6
+drained,"Amity St & Court St",117,448,80.6
+drained,"Bedford Ave & Fenimore St",117,449,80.7
+drained,"Ocean Pkwy & Ave C",116,450,80.8
+drained,"Stuyvesant Ave & Gates Ave",116,451,80.8
+drained,"17 St & 5 Ave",115,452,80.9
+drained,"81 St & 34 Ave",115,453,81.0
+drained,"5 Ave & 3 St",114,454,81.0
+drained,"Court St & Huntington St",114,455,81.1
+drained,"Kosciuszko St & Nostrand Ave",114,456,81.1
+drained,"34 Ave & 74 St",113,457,81.2
+drained,"Broadway & W 122 St",113,458,81.3
+drained,"43 St & Skillman Ave",112,459,81.3
+drained,"Crown St & Rogers Ave",112,460,81.4
+drained,"3 Ave & E 71 St",110,461,81.5
+drained,"Butler St & Court St",110,462,81.5
+drained,"Crescent Ave & Belmont Ave",110,463,81.6
+drained,"Shakespeare Ave & W 169 St",110,464,81.6
+drained,"27 Ave & 9 St",109,465,81.7
+drained,"4 Ave & 3 St",109,466,81.8
+drained,"Albany Ave & Carroll St",109,467,81.8
+drained,"Cathedral Pkwy & Broadway",109,468,81.9
+drained,"E 72 St & York Ave",109,469,81.9
+drained,"Green St & McGuinness Blvd",109,470,82.0
+drained,"Vernon Blvd & 31 Ave",109,471,82.1
+drained,"Greene Ave & Nostrand Ave",108,472,82.1
+drained,"Prospect Park SW & Vanderbilt St",108,473,82.2
+drained,"Rogers Ave & Lenox Rd",108,474,82.2
+drained,"5 Ave & W 139 St",107,475,82.3
+drained,"Center Blvd & 51 Ave",107,476,82.4
+drained,"E 51 St & 1 Ave",107,477,82.4
+drained,Motorgate,106,478,82.5
+drained,"43 Ave & 47 St",105,479,82.5
+drained,"Mt Morris Park W & W 120 St",105,480,82.6
+drained,"3 Ave & E 100 St",104,481,82.7
+drained,"Adam Clayton Powell Blvd & W 118 St",104,482,82.7
+drained,"Decatur St & Saratoga Ave",104,483,82.8
+drained,"E 58 St & 1 Ave (NE Corner)",104,484,82.8
+drained,"Douglass St & 4 Ave",103,485,82.9
+drained,"W 95 St & Broadway",102,486,82.9
+drained,"30 Ave & 47 St",101,487,83.0
+drained,"Sharon St & Olive St",101,488,83.1
+drained,"21 Ave & Shore Blvd",100,489,83.1
+drained,"51 St & 43 Ave",99,490,83.2
+drained,"Bradhurst Ave & W 148 St",99,491,83.2
+drained,"7 Ave & 20 St",98,492,83.3
+drained,"W 15 St & 6 Ave",97,493,83.3
+drained,"39 Dr & 52 St",96,494,83.4
+drained,"43 St & 23 Ave",96,495,83.4
+drained,"Parkside Ave & Ocean Ave",96,496,83.5
+drained,"78 St & Northern Blvd",95,497,83.5
+drained,"Cedar St & Myrtle Ave",95,498,83.6
+drained,"Lexington Ave & E 29 St",95,499,83.6
+drained,"Montgomery St & Franklin Ave",95,500,83.7
+drained,"Van Buren St & Broadway",95,501,83.8
+drained,"44 St & Greenpoint Ave",94,502,83.8
+drained,"Maple St & New York Ave",94,503,83.9
+drained,"7 St & 5 Ave",93,504,83.9
+drained,"Adam Clayton Powell Blvd & W 130 St",92,505,84.0
+drained,"Halsey St & Evergreen Ave",92,506,84.0
+drained,"Harman St & Seneca Ave",92,507,84.1
+drained,"Stuyvesant Walk & 1 Ave Loop",92,508,84.1
+drained,"Caton Ave & E 10 St",91,509,84.2
+drained,"E 132 St & Madison Ave",91,510,84.2
+drained,"Knickerbocker Ave & Halsey St",91,511,84.3
+drained,"Ogden Ave & W 164 St",91,512,84.3
+drained,"President St & Nostrand Ave",91,513,84.4
+drained,"26 Ave & 2 St",90,514,84.4
+drained,"5 St & 6 Ave",90,515,84.5
+drained,"Cedar St & Evergreen Ave",90,516,84.5
+drained,"E 60 St & York Ave",90,517,84.6
+drained,"Park Circle & East Dr",90,518,84.6
+drained,"Beverley Rd & Flatbush Ave",89,519,84.7
+drained,"Franklin Ave & Myrtle Ave",89,520,84.7
+drained,"Henry St & Atlantic Ave",89,521,84.8
+drained,"Moffat St & Bushwick",89,522,84.8
+drained,"Smith St & 3 St",89,523,84.9
+drained,"1 Ave & E 118 St",88,524,84.9
+drained,"Seigel St & Humboldt St",88,525,85.0
+drained,"W 170 St & University Ave",88,526,85.0
+drained,"7 Ave & 17 St",87,527,85.1
+drained,"Berkeley Pl & 6 Ave",87,528,85.1
+drained,"Broadway & W 138 St",87,529,85.2
+drained,"Ditmars Blvd & 19 St",87,530,85.2
+drained,"W 111 St & 5 Ave",87,531,85.2
+drained,"44 St & 48 Ave",86,532,85.3
+drained,"E 25 St & 1 Ave",86,533,85.3
+drained,"23 St & 31 Ave",85,534,85.4
+drained,"43 Ave & 40 St",85,535,85.4
+drained,"Central Ave & Melrose St",85,536,85.5
+drained,"W 39 St & 9 Ave",85,537,85.5
+drained,"48 St & Skillman Ave",84,538,85.6
+drained,"Broadway & W 157 St",84,539,85.6
+drained,"Clermont Ave & Park Ave",84,540,85.7
+drained,"Crescent St & Ditmars Blvd",84,541,85.7
+drained,"Delancey St & Eldridge St",84,542,85.8
+drained,"30 Ave & 12 St",83,543,85.8
+drained,"35 Ave & 10 St",83,544,85.9
+drained,"48 St & 50 Ave",83,545,85.9
+drained,"60 St & 60 Rd",83,546,85.9
+drained,"65 Pl & 53 Ave",83,547,86.0
+drained,"E 15 St & 3 Ave",83,548,86.0
+drained,"Onderdonk Ave & Gates Ave",82,549,86.1
+drained,"Rogers Ave & Lincoln Rd",82,550,86.1
+drained,"W 160 St & St Nicholas Ave",82,551,86.2
+drained,"3 Ave & E 169 St",81,552,86.2
+drained,"Carlton Ave & Park Ave",81,553,86.3
+drained,"W 94 St & Central Park W",81,554,86.3
+drained,"71 St & 32 Ave",80,555,86.4
+drained,"Grove St & Broadway",80,556,86.4
+drained,"Riverside Dr & W 148 St",79,557,86.4
+drained,"27 Ave & 3 St",78,558,86.5
+drained,"34 Ave & Vernon Blvd",78,559,86.5
+drained,"E 95 St & 3 Ave",78,560,86.6
+drained,"Rogers Ave & Sterling St",78,561,86.6
+drained,"65 Pl & Central Ave",77,562,86.7
+drained,"16 St & 4 Ave",76,563,86.7
+drained,"Hancock St & Bedford Ave",76,564,86.7
+drained,"Prospect Park SW & 10 Ave",76,565,86.8
+drained,"W 13 St & 7 Ave",76,566,86.8
+drained,"Windsor Pl & 8 Ave",76,567,86.9
+drained,"Bedford Ave & Montgomery St",75,568,86.9
+drained,"Bleecker St & Forest Ave",75,569,87.0
+drained,"W 181 St & Riverside Dr",75,570,87.0
+drained,"1 Ave & E 110 St",74,571,87.0
+drained,"12 St & 4 Ave",74,572,87.1
+drained,"34 Ave & 31 St",74,573,87.1
+drained,"46 St & 6 Ave",74,574,87.2
+drained,"Amory Ct & Metropolitan Ave",74,575,87.2
+drained,"Broadway & W 153 St",74,576,87.2
+drained,"E 10 St & 5 Ave",74,577,87.3
+drained,"Pacific St & Nevins St",74,578,87.3
+drained,"Plaza St East & Flatbush Ave",74,579,87.4
+drained,"Sterling St & Bedford Ave",74,580,87.4
+drained,"Albany Ave & Fulton St",73,581,87.4
+drained,"Boerum St & Broadway",73,582,87.5
+drained,"St Johns Pl & Kingston Ave",73,583,87.5
+drained,"W 25 St & 8 Ave",73,584,87.6
+drained,"E 138 St & 5 Ave",72,585,87.6
+drained,"Fresh Pond Rd & 69 Ave",72,586,87.6
+drained,"Union Ave & Jackson St",72,587,87.7
+drained,"37 St & 24 Ave",71,588,87.7
+drained,"51 St & Hobart St",71,589,87.8
+drained,"Ditmars Blvd & 43 St",71,590,87.8
+drained,"Madison St & Woodward Ave",71,591,87.8
+drained,"Malcolm X Blvd & DeKalb Ave",71,592,87.9
+drained,"Woodside Ave & 55 St",71,593,87.9
+drained,"Beck St & Leggett Ave",70,594,88.0
+drained,"Hamilton Pl & W 140 St",70,595,88.0
+drained,"Riverside Dr E & W 155 St",70,596,88.0
+drained,"W 30 St & 8 Ave",70,597,88.1
+drained,"Willis Ave & E 141 St",70,598,88.1
+drained,"34 Ave & 45 St",69,599,88.2
+drained,"Clinton St & Centre St",69,600,88.2
+drained,"Newton Rd & 44 St",69,601,88.2
+drained,"W 186 St & St Nicholas Ave",69,602,88.3
+drained,"61 St & 60 Ln",68,603,88.3
+drained,"Madison St & Seneca Ave",68,604,88.3
+drained,"University Ave & W 168 St",68,605,88.4
+drained,"Eldert St & Bushwick Ave",67,606,88.4
+drained,"Forley St & Lamont Ave",66,607,88.5
+drained,"George St & Wilson Ave",65,608,88.5
+drained,"Manhattan Ave & Devoe St",65,609,88.5
+drained,"W 148 St & Amsterdam Ave",65,610,88.6
+drained,"48 St & Barnett Ave",64,611,88.6
+drained,"Arthur Ave & E Tremont Ave",64,612,88.6
+drained,"Myrtle Ave & 65 St",64,613,88.7
+drained,"W 144 St & Adam Clayton Powell Blvd",64,614,88.7
+drained,"50 Ave & 65 St",63,615,88.7
+drained,"Adam Clayton Powell Blvd & W 132 St",63,616,88.8
+drained,"Bedford Ave & Beverley Rd",63,617,88.8
+drained,"Parade Pl & Crooke Ave",63,618,88.8
+drained,"Skillman Ave & 54 St",63,619,88.9
+drained,"Sterling St & Nostrand Ave",63,620,88.9
+drained,"Thomas S. Boyland St & Macon St",63,621,89.0
+drained,"W 84 St & Broadway",63,622,89.0
+drained,"24 Ave & 26 St",62,623,89.0
+drained,"32 Ave & 81 St",62,624,89.1
+drained,"Broadway & W 160 St",62,625,89.1
+drained,"Fresh Pond Rd & Eliot Ave",62,626,89.1
+drained,"Willoughby Ave & Onderdonk Ave",62,627,89.2
+drained,"35 St & Broadway",61,628,89.2
+drained,"5 Ave & E 135 St",61,629,89.2
+drained,"Center Blvd & 48 Ave",61,630,89.3
+drained,"E 118 St & Park Ave",61,631,89.3
+drained,"Hughes Ave & Oak Tree Pl",61,632,89.3
+drained,"McKibbin St & Manhattan Ave",61,633,89.4
+drained,"Nostrand Ave & Rutland Rd",61,634,89.4
+drained,"Pleasant Ave & E 120 St",61,635,89.4
+drained,"Winthrop St & Rogers Ave",61,636,89.5
+drained,"43 St & 35 Ave",60,637,89.5
+drained,"E 142 St & 3 Ave",60,638,89.5
+drained,"Fort Hamilton Pkwy & E 5 St",60,639,89.6
+drained,"Lenox Ave & W 140 St",60,640,89.6
+drained,"Park Pl & Utica Ave",60,641,89.6
+drained,"Willis Ave & Bruckner Blvd",60,642,89.7
+drained,"34 Ave & 21 St",59,643,89.7
+drained,"39 Ave & 45 St",59,644,89.7
+drained,"Cortelyou Rd & Stratford Rd",59,645,89.8
+drained,"E 106 St & 1 Ave",59,646,89.8
+drained,"E 3 St & Church Ave",59,647,89.8
+drained,"Eastern Pkwy & Troy Ave",59,648,89.9
+drained,"McDonald Ave & Vanderbilt St",59,649,89.9
+drained,"Park Pl & Buffalo Ave",59,650,89.9
+drained,"Prospect Park SW & Greenwood Ave",59,651,90.0
+drained,"Van Brunt St & Wolcott St",59,652,90.0
+drained,"30 Ave & 70 St",58,653,90.0
+drained,"95 St & 35 Ave",58,654,90.1
+drained,"72 St & 31 Ave",57,655,90.1
+drained,"Carroll St & Franklin Ave",57,656,90.1
+drained,"Kingston Ave & E New York Ave",57,657,90.2
+drained,"21 St & Hoyt Ave S",56,658,90.2
+drained,"Amsterdam Ave & W 131 St",56,659,90.2
+drained,"Bedford Ave & Maple St",56,660,90.2
+drained,"Boone Ave & E 172 St",56,661,90.3
+drained,"Central Ave & Covert St",56,662,90.3
+drained,"Crescent St & 35 Ave",56,663,90.3
+drained,"Hull Ave & E Gun Hill Rd",56,664,90.4
+drained,"Taylor St & Bedford Ave",56,665,90.4
+drained,"Withers St & Kingsland Ave",56,666,90.4
+drained,"21 St & 23 Ave",55,667,90.5
+drained,"32 Ave & 77 St",55,668,90.5
+drained,"64 St & 51 Ave",55,669,90.5
+drained,"MacDonough St & Marcy Ave",55,670,90.6
+drained,"Broadway & Hancock St",54,671,90.6
+drained,"Brooklyn Ave & Lefferts Ave",54,672,90.6
+drained,"E 128 St & Madison Ave",54,673,90.6
+drained,"Lexington Ave & E 128 St",54,674,90.7
+drained,"Prospect Ave & E 167 St",54,675,90.7
+drained,"21 St & 4 Ave",53,676,90.7
+drained,"46 St & 25 Ave",53,677,90.8
+drained,"7 Ave & 40 St",53,678,90.8
+drained,"71 Ave & Myrtle Ave",53,679,90.8
+drained,"Caton Ave & Argyle Rd",53,680,90.8
+drained,"Cauldwell Ave & E 158 St",53,681,90.9
+drained,"Leonard St & Nassau Ave",53,682,90.9
+drained,"Sedgwick Ave & W 231 St",53,683,90.9
+drained,"W 18 St & 9 Ave",53,684,91.0
+drained,"86 St & 35 Ave",52,685,91.0
+drained,"Bedford Ave & Clarkson Ave",52,686,91.0
+drained,"Jerome Ave & E 198 St",52,687,91.1
+drained,"Judge St & Britton Ave",52,688,91.1
+drained,"Lincoln Ave & E 134 St",52,689,91.1
+drained,"Madison Ave & E 120 St",52,690,91.1
+drained,"St Nicholas Ave & W 137 St",52,691,91.2
+drained,"Steinway St & Ditmars Blvd",52,692,91.2
+drained,"5 Ave & W 131 St",51,693,91.2
+drained,"8 St & Astoria Blvd",51,694,91.3
+drained,"Bond St & Bergen St",51,695,91.3
+drained,"E 65 St & 2 Ave",51,696,91.3
+drained,"Parkside Ave & Flatbush Ave",51,697,91.3
+drained,"Sedgwick Ave & W 195 St",51,698,91.4
+drained,"Suydam St & Knickerbocker Ave",51,699,91.4
+drained,"Thomas S. Boyland St & Marion St",51,700,91.4
+drained,"Tinton Ave & E 165 St",51,701,91.5
+drained,"W 17 St & 8 Ave",51,702,91.5
+drained,"W 237 St & Hudson Manor Terrace",51,703,91.5
+drained,"81 St & 35 Ave",50,704,91.5
+drained,"Claflin Ave & Reservoir Ave",50,705,91.6
+drained,"DeKalb Ave & S Portland Ave",50,706,91.6
+drained,"Greenpoint Ave & 47 St",50,707,91.6
+drained,"Lenox Ave & W 117 St",50,708,91.6
+drained,"Pacific St & Troy Ave",50,709,91.7
+drained,"Schenectady Ave & Prospect Pl",50,710,91.7
+drained,"34 Ave & 71 St",49,711,91.7
+drained,"6 Ave & 74 St",49,712,91.8
+drained,"Amsterdam Ave & W 162 St",49,713,91.8
+drained,"Beaver St & Fayette St",49,714,91.8
+drained,"Morningside Dr & Amsterdam Ave",49,715,91.8
+drained,"Southern Blvd & Ave St John",49,716,91.9
+drained,"W 190 St & St Nicholas Ave",49,717,91.9
+drained,"3 Ave & Franklin Ave",48,718,91.9
+drained,"8 Ave & W 27 St",48,719,91.9
+drained,"Centre St & Seneca Ave",48,720,92.0
+drained,"Chester Ave & 12 Ave",48,721,92.0
+drained,"Cypress Ave & Palmetto St",48,722,92.0
+drained,"E 91 St & Park Ave",48,723,92.1
+drained,"Queens Blvd & 56 St",48,724,92.1
+drained,"Irving Ave & DeKalb Ave",47,725,92.1
+drained,"St James Pl & Pearl St",47,726,92.1
+drained,"27 St & Hunter St",46,727,92.2
+drained,"Carroll St & 5 Ave",46,728,92.2
+drained,"Maple St & Albany Ave",46,729,92.2
+drained,"Morris Ave & E 163 St",46,730,92.2
+drained,"Nelson Ave & 167 St",46,731,92.3
+drained,"Pleasant Ave & E 116 St",46,732,92.3
+drained,"St Nicholas Ave & Manhattan Ave",46,733,92.3
+drained,"W 45 St & 8 Ave",46,734,92.3
+drained,"90 St & 32 Ave",45,735,92.4
+drained,"Amsterdam Ave & W 186 St",45,736,92.4
+drained,"Broadway & W 142 St",45,737,92.4
+drained,"Cortelyou Rd & E 19 St",45,738,92.4
+drained,"Fort Hamilton Pkwy & E 2 St",45,739,92.5
+drained,"Pacific St & Ralph Ave",45,740,92.5
+drained,"Southern Blvd & E 174 St",45,741,92.5
+drained,"51 St & Queens Blvd",44,742,92.5
+drained,"69 St & 43 Ave",44,743,92.6
+drained,"Broadway & Furman Ave",44,744,92.6
+drained,"Eastern Pkwy & Rochester Ave",44,745,92.6
+drained,"Rugby Rd & Albemarle Rd",44,746,92.6
+drained,"St Nicholas Ave & W 134 St",44,747,92.7
+drained,"3 Ave & E 112 St",43,748,92.7
+drained,"3 Ave & E 170 St",43,749,92.7
+drained,"35 St & 30 Ave",43,750,92.7
+drained,"5 Ave & 44 St",43,751,92.8
+drained,"53 Ave & 62 St",43,752,92.8
+drained,"60 Pl & Bleecker St",43,753,92.8
+drained,"Amsterdam Ave & W 152 St",43,754,92.8
+drained,"Cauldwell Ave & E 161 St",43,755,92.8
+drained,"Cortelyou Rd & E 8 St",43,756,92.9
+drained,"Little West St & 1 Pl",43,757,92.9
+drained,"Metropolitan Ave & Bedford Ave",43,758,92.9
+drained,"Troy Ave & Linden Blvd",43,759,92.9
+drained,"W 238 St & Riverdale Ave",43,760,93.0
+drained,"Willoughby St & Ashland Pl",43,761,93.0
+drained,"34 St & 35 Ave",42,762,93.0
+drained,"57 St & 43 Ave",42,763,93.0
+drained,"E 205 St & Webster Ave",42,764,93.1
+drained,"Hull Ave & E 209 St",42,765,93.1
+drained,"Lefferts Pl & Franklin Ave",42,766,93.1
+drained,"McKeever Pl & Sullivan Pl",42,767,93.1
+drained,"Patchen Ave & Bainbridge St",42,768,93.2
+drained,"S Portland Ave & Hanson Pl",42,769,93.2
+drained,"Seaman Ave & Beak St",42,770,93.2
+drained,"35 St & 21 Ave",41,771,93.2
+drained,"60 Pl & Linden St",41,772,93.2
+drained,"60 St & 37 Ave",41,773,93.3
+drained,"Bergen St & Saratoga Ave",41,774,93.3
+drained,"Boston Rd & Prospect Ave",41,775,93.3
+drained,"Central Ave & Decatur St",41,776,93.3
+drained,"E 156 St & Courtlandt Ave",41,777,93.4
+drained,"E 180 St & Monterey Ave",41,778,93.4
+drained,"Giles Pl & Fort Independence St",41,779,93.4
+drained,"Irving Ave & Harman St",41,780,93.4
+drained,"Ocean Pkwy & Church Ave",41,781,93.5
+drained,"Sedgwick Ave & W Tremont Ave",41,782,93.5
+drained,"St James Pl & Oliver St",41,783,93.5
+drained,"40 Ave & 9 St",40,784,93.5
+drained,"55 St & 5 Ave",40,785,93.5
+drained,"73 St & Ridge Blvd",40,786,93.6
+drained,"90 St & 51 Ave",40,787,93.6
+drained,"Atlantic Ave & Furman St",40,788,93.6
+drained,"E 8 St & Beverley Rd",40,789,93.6
+drained,"E Burnside Ave & Ryer Ave",40,790,93.7
+drained,"Eastern Pkwy & Nostrand Ave",40,791,93.7
+drained,"New York Ave & Montgomery St",40,792,93.7
+drained,"Stratford Rd & Beverley Rd",40,793,93.7
+drained,"Van Cortlandt Park S & Gouverneur Ave",40,794,93.7
+drained,"Van Dam St & Meeker Ave",40,795,93.8
+drained,"64 St & Woodbine St",39,796,93.8
+drained,"97 St & 57 Ave",39,797,93.8
+drained,"Central Ave & Flushing Ave",39,798,93.8
+drained,"Nagle Ave & Thayer St",39,799,93.8
+drained,"Troy Ave & Park Pl",39,800,93.9
+drained,"Wyckoff St & 3 Ave",39,801,93.9
+drained,"3 Ave & Carroll St",38,802,93.9
+drained,"30 Ave & 80 St",38,803,93.9
+drained,"43 St & Broadway",38,804,94.0
+drained,"46 St & Queens Blvd",38,805,94.0
+drained,"56 Dr & 61 St",38,806,94.0
+drained,"62 Dr & 110 St",38,807,94.0
+drained,"Bedford Ave & Nassau Ave",38,808,94.0
+drained,"E 116 St & 1 Ave",38,809,94.1
+drained,"Eames Pl & Claflin Ave",38,810,94.1
+drained,"Fulton St & Saratoga Ave",38,811,94.1
+drained,"Grand Concourse & E 176 St",38,812,94.1
+drained,"Lewis Ave & Decatur St",38,813,94.1
+drained,"Lincoln Pl & Classon Ave",38,814,94.2
+drained,"Nagle Ave & Ellwood St",38,815,94.2
+drained,"Rogers Ave & Snyder Ave",38,816,94.2
+drained,"Sterling Pl & Schenectady Ave",38,817,94.2
+drained,"Tiebout Ave & E 184 St",38,818,94.3
+drained,"Anthony Ave & E Tremont Ave",37,819,94.3
+drained,"E 118 St & 3 Ave",37,820,94.3
+drained,"E 17 St & Beverley Rd",37,821,94.3
+drained,"Edgecombe Ave & W 145 St",37,822,94.3
+drained,"Menahan St & Seneca Ave",37,823,94.4
+drained,"W 140 St & Riverside Dr",37,824,94.4
+drained,"25 Ave & 85 St",36,825,94.4
+drained,"37 Ave & 63 St",36,826,94.4
+drained,"38 Ave & 29 St",36,827,94.4
+drained,"82 St & 30 Ave",36,828,94.5
+drained,"Alexander Ave & E 134 St",36,829,94.5
+drained,"Cortelyou Rd & Argyle Rd",36,830,94.5
+drained,"Ditmars Blvd & 48 St",36,831,94.5
+drained,"E 171 St & 3 Ave",36,832,94.5
+drained,"Gansevoort St & Hudson St",36,833,94.6
+drained,"53 St & 5 Ave",35,834,94.6
+drained,"Bainbridge Ave & E 196 St",35,835,94.6
+drained,"Division Ave & Marcy Ave",35,836,94.6
+drained,"E 33 St & Park Ave",35,837,94.6
+drained,"Louis Nine Blvd & Intervale Ave",35,838,94.7
+drained,"MacDougal St & Rockaway Ave",35,839,94.7
+drained,"Parkside Ave & Parade Pl",35,840,94.7
+drained,"Willis Ave & E 137 St",35,841,94.7
+drained,"21 St & 20 Ave",34,842,94.7
+drained,"30 Ave & 21 St",34,843,94.7
+drained,"34 Ave & Junction Blvd",34,844,94.8
+drained,"92 St & 35 Ave",34,845,94.8
+drained,"Dean St & Hoyt St",34,846,94.8
+drained,"E 16 St & Cortelyou Rd",34,847,94.8
+drained,"E 163 St & Union Ave",34,848,94.8
+drained,"E 169 St & Webster Ave",34,849,94.9
+drained,"Macombs Rd & W 175 St",34,850,94.9
+drained,"Netherland Ave & W 232 St",34,851,94.9
+drained,"Ogden Ave & Merriam Ave",34,852,94.9
+drained,"Willoughby Ave & Walworth St",34,853,94.9
+drained,"103 St & Martense Ave",33,854,95.0
+drained,"108 St & 52 Ave",33,855,95.0
+drained,"35 St & 34 Ave",33,856,95.0
+drained,"53 St & 4 Ave",33,857,95.0
+drained,"E 160 St & Tinton Ave",33,858,95.0
+drained,"E 179 St & Daly Ave",33,859,95.0
+drained,"E 188 St & Hughes Ave",33,860,95.1
+drained,"E 38 St & Church Ave",33,861,95.1
+drained,"Edgecombe Ave & W 150 St",33,862,95.1
+drained,"Forsyth St & Broome St",33,863,95.1
+drained,"Lenox Ave & W 133 St",33,864,95.1
+drained,"Riverside Dr & W 153 St",33,865,95.2
+drained,"Sheridan Ave & E 168 St",33,866,95.2
+drained,"St Marks Ave & Ralph Ave",33,867,95.2
+drained,"St Marks Ave & Rochester Ave",33,868,95.2
+drained,"St Marks Pl & 4 Ave",33,869,95.2
+drained,"W 160 St & Riverside Dr",33,870,95.2
+drained,"Westchester Ave & Jackson Ave",33,871,95.3
+drained,"79 St & Woodside Ave",32,872,95.3
+drained,"Adam Clayton Powell Blvd & W 123 St",32,873,95.3
+drained,"Grand Ave & Remsen Pl",32,874,95.3
+drained,"Jerome Ave & Ogden Ave",32,875,95.3
+drained,"John St & William St",32,876,95.4
+drained,"Maple St & Flatbush Ave",32,877,95.4
+drained,"Park Ave & E 179 St",32,878,95.4
+drained,"Pioneer St & Van Brunt St",32,879,95.4
+drained,"Prospect Ave & Longwood Ave",32,880,95.4
+drained,"4 Ave & E 12 St",31,881,95.4
+drained,"62 St & Northern Blvd",31,882,95.5
+drained,"Austin St & 66 Ave",31,883,95.5
+drained,"Clinton St & Tillary St",31,884,95.5
+drained,"Corona Ave & 111 St",31,885,95.5
+drained,"E 171 St & Webster Ave",31,886,95.5
+drained,"E 97 St & 3 Ave",31,887,95.5
+drained,"Grand Concourse & E 164 St",31,888,95.6
+drained,"Grand Concourse & E 181 St",31,889,95.6
+drained,"Leonard St & Church St",31,890,95.6
+drained,"Prospect Ave & Vanderbilt St",31,891,95.6
+drained,"Scholes St & Lorimer St",31,892,95.6
+drained,"3 Ave & Wakeman Pl",30,893,95.6
+drained,"Buffalo Ave & St John's Pl",30,894,95.7
+drained,"Columbia St & W 9 St",30,895,95.7
+drained,"Crotona Ave & Crotona Park N",30,896,95.7
+drained,"Dahill Rd & 12 Ave",30,897,95.7
+drained,"E 114 St & 1 Ave",30,898,95.7
+drained,"E 19 St & Beverley Rd",30,899,95.7
+drained,"Knolls Crescent & Kappock St",30,900,95.8
+drained,"Margaret Corbin Plz & Ft Washington Ave",30,901,95.8
+drained,"W 155 St & Frederick Douglass Blvd",30,902,95.8
+drained,"20 Ave & 48 St",29,903,95.8
+drained,"31 Ave & 86 St",29,904,95.8
+drained,"39 Ave & 56 St",29,905,95.8
+drained,"46 St & 30 Rd",29,906,95.9
+drained,"Broadway & Ellwood St",29,907,95.9
+drained,"Crotona Ave & E 183 St",29,908,95.9
+drained,"Park Ave & St Edwards St",29,909,95.9
+drained,"Post Rd & W 251 St",29,910,95.9
+drained,"Steinway St & 23 Ave",29,911,95.9
+drained,"Turner Pl & Coney Island Ave",29,912,96.0
+drained,"Wakeman Pl & Ridge Blvd",29,913,96.0
+drained,"Westchester Ave & Longwood Ave",29,914,96.0
+drained,"104 St & 32 Ave",28,915,96.0
+drained,"3 St & 7 Ave",28,916,96.0
+drained,"5 Ave & 41 St",28,917,96.0
+drained,"72 Rd & 113 St",28,918,96.1
+drained,"Audubon Ave & W 179 St",28,919,96.1
+drained,"Boston Rd & E 167 St",28,920,96.1
+drained,"Bushwick Ave & Stagg St",28,921,96.1
+drained,"Convent Ave & W 151 St",28,922,96.1
+drained,"Corona Ave & 92 St",28,923,96.1
+drained,"E 135 St & St Ann's Ave",28,924,96.1
+drained,"E 141 St & St Ann's Ave",28,925,96.2
+drained,"E 51 St & Linden Blvd",28,926,96.2
+drained,"Greenwood Ave & E 4 St",28,927,96.2
+drained,"Kingston Ave & Herkimer St",28,928,96.2
+drained,"Morningside Ave & W 123 St",28,929,96.2
+drained,"Rockaway Ave & Bainbridge St",28,930,96.2
+drained,"W 133 St & 12 Ave",28,931,96.3
+drained,"W Fordham Rd & Loring Pl N",28,932,96.3
+drained,"West Drive & Prospect Park West",28,933,96.3
+drained,"111 St & 53 Ave",27,934,96.3
+drained,"19 St & 8 Ave",27,935,96.3
+drained,"23 Ave & 27 St",27,936,96.3
+drained,"3 Ave & 14 St",27,937,96.3
+drained,"31 Ave & 103 St",27,938,96.4
+drained,"31 Ave & 57 St",27,939,96.4
+drained,"31 Ave & 84 St",27,940,96.4
+drained,"60 Pl & 67 Ave",27,941,96.4
+drained,"63 Dr & 102 St",27,942,96.4
+drained,"77 St & Colonial Rd",27,943,96.4
+drained,"Bergen St & 4 Ave",27,944,96.5
+drained,"Bergen St & Buffalo Ave",27,945,96.5
+drained,"Brook Ave & E 157 St",27,946,96.5
+drained,"Concourse Village East & E 158 St",27,947,96.5
+drained,"Crotona Park East & E 173 St",27,948,96.5
+drained,"E 155 St & Courtlandt Ave",27,949,96.5
+drained,"E 179 St & Southern Blvd",27,950,96.5
+drained,"E 182 St & Morris Ave",27,951,96.6
+drained,"Frost St & Debevoise Ave",27,952,96.6
+drained,"Ogden Ave & W 165 St",27,953,96.6
+drained,"47 St & 3 Ave",26,954,96.6
+drained,"49 Ave & 108 St",26,955,96.6
+drained,"58 St & 32 Ave",26,956,96.6
+drained,"Bayard St & Baxter St",26,957,96.6
+drained,"Calyer St & Jewel St",26,958,96.7
+drained,"Clarkson Ave & Troy Ave",26,959,96.7
+drained,"Flatbush Ave & Fenimore St",26,960,96.7
+drained,"Fort Washington Ave & W 190 St",26,961,96.7
+drained,"Jackson Mill Rd & 93 St",26,962,96.7
+drained,"Lenox Rd & E 43 St",26,963,96.7
+drained,"Lorimer St & Broadway",26,964,96.7
+drained,"Morgan Ave & Maspeth Ave",26,965,96.8
+drained,"New York Ave & Snyder Ave",26,966,96.8
+drained,"Popham Ave & W 174 St",26,967,96.8
+drained,"Prospect Pl & Howard Ave",26,968,96.8
+drained,"Sherman Ave & Thayer St",26,969,96.8
+drained,"Valentine Ave & E 198 St",26,970,96.8
+drained,"W 176 St & Montgomery Ave",26,971,96.8
+drained,"34 Ave & 13 St",25,972,96.9
+drained,"96 St & Northern Blvd",25,973,96.9
+drained,"99 St & 65 Rd",25,974,96.9
+drained,"Anthony Ave & E 175 St",25,975,96.9
+drained,"Aqueduct Ave & W 190 St",25,976,96.9
+drained,"Case St & 94 St",25,977,96.9
+drained,"Corona Ave & 102 St",25,978,96.9
+drained,"E 180 St & Prospect Ave",25,979,97.0
+drained,"Grand Concourse & E 156 St",25,980,97.0
+drained,"Grand Concourse & E 167 St",25,981,97.0
+drained,"Knickerbocker Ave & George St",25,982,97.0
+drained,"Lenox Ave & W 115 St",25,983,97.0
+drained,"MacDonough St & Malcolm X Blvd",25,984,97.0
+drained,"Ocean Ave & Tennis Ct",25,985,97.0
+drained,"Pacific St & Rochester Ave",25,986,97.1
+drained,"Palmetto St & Traffic Ave",25,987,97.1
+drained,"Roebling St & N 4 St",25,988,97.1
+drained,"Sterling Pl & Rochester Ave",25,989,97.1
+drained,"W 180 St & Fort Washington Ave",25,990,97.1
+drained,"14 St & 5 Ave",24,991,97.1
+drained,"2 Ave & E 99 St",24,992,97.1
+drained,"36 Ave & 31 St",24,993,97.1
+drained,"38 St & 30 Ave",24,994,97.2
+drained,"49 St & 31 Ave",24,995,97.2
+drained,"65 Ln & Metropolitan Ave",24,996,97.2
+drained,"67 Ave & Queens Blvd S",24,997,97.2
+drained,"99 St & 32 Ave",24,998,97.2
+drained,"Crotona Pkwy & Elsmere Pl",24,999,97.2
+drained,"E 167 St & Franklin Ave",24,1000,97.2
+drained,"E 170 St & Sheridan Ave",24,1001,97.3
+drained,"Empire Blvd & New York Ave",24,1002,97.3
+drained,"Featherbed Ln & Nelson Ave",24,1003,97.3
+drained,"Grand Ave & W 181 St",24,1004,97.3
+drained,"Johnson Ave & W 235 St",24,1005,97.3
+drained,"Matthews Ct & Coney Island Ave",24,1006,97.3
+drained,"St Nicholas Ave & W 157 St",24,1007,97.3
+drained,"Strong St & University Ave",24,1008,97.3
+drained,"W 218 St & Indian Rd",24,1009,97.4
+drained,"39 St & 47 Ave",23,1010,97.4
+drained,"63 Ave & 99 St",23,1011,97.4
+drained,"63 St & 5 Ave",23,1012,97.4
+drained,"74 St & Woodside Ave",23,1013,97.4
+drained,"Broadway & W 261 St",23,1014,97.4
+drained,"Frederick Douglass Blvd & W 145 St",23,1015,97.4
+drained,"Henry St & W 9 St",23,1016,97.5
+drained,"Loring Pl North & W 183 St",23,1017,97.5
+drained,"Melrose Ave & E 154 St",23,1018,97.5
+drained,"Pacific St & Thomas S. Boyland St",23,1019,97.5
+drained,"Park Ave & E 162 St",23,1020,97.5
+drained,"Rugby Rd & Beverley Rd",23,1021,97.5
+drained,"Sedgwick Ave & Hillman Ave",23,1022,97.5
+drained,"St Nicholas Ave & W 126 St",23,1023,97.5
+drained,"Sterling Pl & Ralph Ave",23,1024,97.6
+drained,"20 Ave & 38 St",22,1025,97.6
+drained,"Bainbridge Ave & E 193 St",22,1026,97.6
+drained,"Clay Ave & E 173 St",22,1027,97.6
+drained,"E 156 St & Brook Ave",22,1028,97.6
+drained,"Myrtle Ave & Fleet Pl",22,1029,97.6
+drained,"Ovington Ave & 3 Ave",22,1030,97.6
+drained,"W 163 St & Edgecombe Ave",22,1031,97.6
+drained,"W 163 St & Riverside Dr",22,1032,97.7
+drained,"32 Ave & 84 St",21,1033,97.7
+drained,"46 Rd & 11 St",21,1034,97.7
+drained,"61 St & Queens Blvd",21,1035,97.7
+drained,"65 Pl & Woodside Ave",21,1036,97.7
+drained,"77 St & 31 Ave",21,1037,97.7
+drained,"Butler St & 27 Ave",21,1038,97.7
+drained,"Caton Ave & E 7 St",21,1039,97.7
+drained,"Columbus Pl & Atlantic Ave",21,1040,97.7
+drained,"Ditmars Blvd & 76 St",21,1041,97.8
+drained,"Gerard Ave & E 165 St",21,1042,97.8
+drained,"Morris Ave & E 153 St",21,1043,97.8
+drained,"Queens Blvd N & 67 Rd",21,1044,97.8
+drained,"1 Ave & E 30 St",20,1045,97.8
+drained,"108 St & 62 Dr",20,1046,97.8
+drained,"48 Ave & 37 St",20,1047,97.8
+drained,"53 St & Roosevelt Ave",20,1048,97.8
+drained,"56 St & Arnold Ave",20,1049,97.8
+drained,"57 St & 4 Ave",20,1050,97.9
+drained,"57 St & 7 Ave",20,1051,97.9
+drained,"6 Ave & 55 St",20,1052,97.9
+drained,"60 Pl & Flushing Ave",20,1053,97.9
+drained,"76 St & 45 Ave",20,1054,97.9
+drained,"97 St & 23 Ave",20,1055,97.9
+drained,"Audubon Ave & Fort George Ave",20,1056,97.9
+drained,"Bailey Ave & Sedgwick Ave",20,1057,97.9
+drained,"Bay Ridge Pkwy & 5 Ave",20,1058,97.9
+drained,"Broadway & W 234 St",20,1059,98.0
+drained,"Carroll St & Rochester Ave",20,1060,98.0
+drained,"E 176 St & Clinton Ave",20,1061,98.0
+drained,"E 8 St & Caton Ave",20,1062,98.0
+drained,"President St & Hoyt St",20,1063,98.0
+drained,"Seneca Ave & Decatur St",20,1064,98.0
+drained,"Tilden Ave & Lott St",20,1065,98.0
+drained,"Vyse Ave & E 181 St",20,1066,98.0
+drained,"42 Pl & Northern Blvd",19,1067,98.0
+drained,"91 St & 31 Ave",19,1068,98.1
+drained,"E 165 St & Clay Ave",19,1069,98.1
+drained,"E 170 St & Webster Ave",19,1070,98.1
+drained,"E 182 St & Grand Concourse",19,1071,98.1
+drained,"Forest Ave & Summerfield St",19,1072,98.1
+drained,"Grand Central Pkwy & 62 Dr",19,1073,98.1
+drained,"Grove St & Fresh Pond Rd",19,1074,98.1
+drained,"Herkimer St & Eastern Pkwy",19,1075,98.1
+drained,"Marion Ave & Mosholu Pkwy",19,1076,98.1
+drained,"Menahan St & Wyckoff Ave",19,1077,98.2
+drained,"Seaman Ave & Isham St",19,1078,98.2
+drained,"Shore Rd & Oliver St",19,1079,98.2
+drained,"Union Ave & E 169 St",19,1080,98.2
+drained,"W 171 St & St Nicholas Ave",19,1081,98.2
+drained,"W Tremont Ave & Matthewson Rd",19,1082,98.2
+drained,"12 Ave & 36 St",18,1083,98.2
+drained,"48 St & 5 Ave",18,1084,98.2
+drained,"57 Ave & 98 Pl",18,1085,98.2
+drained,"99 St & 58 Ave",18,1086,98.2
+drained,"Benham St & Roosevelt Ave",18,1087,98.3
+drained,"Brook Ave & E 148 St",18,1088,98.3
+drained,"Buchanan Pl & Grand Ave",18,1089,98.3
+drained,"Columbia St & Lorraine St",18,1090,98.3
+drained,"E 201 St & Briggs Ave",18,1091,98.3
+drained,"Gillmore St & 27 Ave",18,1092,98.3
+drained,"Jerome Ave & E Mosholu Pkwy N",18,1093,98.3
+drained,"Sedgwick Ave & Giles Pl",18,1094,98.3
+drained,"Sedgwick Ave & W Burnside Ave",18,1095,98.3
+drained,"Soissons Landing",18,1096,98.3
+drained,"Southern Blvd & E 180 St",18,1097,98.4
+drained,"Stephen St & Seneca Ave",18,1098,98.4
+drained,"W 190 St & Broadway",18,1099,98.4
+drained,"Yellowstone Blvd & 65 Ave",18,1100,98.4
+drained,"10 Ave & W 215 St",17,1101,98.4
+drained,"100 St & Lewis Ave",17,1102,98.4
+drained,"24 Ave & 92 St",17,1103,98.4
+drained,"3 St & Hoyt St",17,1104,98.4
+drained,"31 Ave & Steinway St",17,1105,98.4
+drained,"56 Ave & Junction Blvd",17,1106,98.4
+drained,"59 St & 59 Rd",17,1107,98.4
+drained,"6 Ave & W 33 St",17,1108,98.5
+drained,"60 Ave & Fresh Pond Rd",17,1109,98.5
+drained,"64 Rd & Grand Central Pkwy",17,1110,98.5
+drained,"71 Ave & 110 St",17,1111,98.5
+drained,"72 St & Woodside Ave",17,1112,98.5
+drained,"Albemarle Rd & E 21 St",17,1113,98.5
+drained,"Andrews Ave S & W 179 St",17,1114,98.5
+drained,"Buffalo Ave & E New York Ave",17,1115,98.5
+drained,"E 115 St & Lexington Ave",17,1116,98.5
+drained,"E 128 St & 3 Ave",17,1117,98.5
+drained,"E 158 St & Melrose Ave",17,1118,98.6
+drained,"E 21 St & Church Ave",17,1119,98.6
+drained,"Independence Ave & W 240 St",17,1120,98.6
+drained,"Jackson Mill Rd & 24 Ave",17,1121,98.6
+drained,"Sherman Ave & E 166 St",17,1122,98.6
+drained,"W 146 St & Broadway",17,1123,98.6
+drained,"W 22 St & 10 Ave",17,1124,98.6
+drained,"Washington Ave & E 163 St",17,1125,98.6
+drained,"Washington Ave & E 167 St",17,1126,98.6
+drained,"Westchester Ave & E 156 St",17,1127,98.6
+drained,"50 St & 30 Ave",16,1128,98.6
+drained,"6 Ave & 78 St",16,1129,98.7
+drained,"68 St & 5 Ave",16,1130,98.7
+drained,"87 St & 30 Ave",16,1131,98.7
+drained,"Arion Pl & Broadway",16,1132,98.7
+drained,"Broadway & Moylan Pl",16,1133,98.7
+drained,"Carroll St & Utica Ave",16,1134,98.7
+drained,"Commerce St & Van Brunt St",16,1135,98.7
+drained,"E 94 St & Madison Ave",16,1136,98.7
+drained,"E New York Ave & Troy Ave",16,1137,98.7
+drained,"Intervale Ave & Kelly St",16,1138,98.7
+drained,"Morris Ave & E 171 St",16,1139,98.7
+drained,"Tyler Ave & Maurice Ave",16,1140,98.8
+drained,"104 St & Northern Blvd",15,1141,98.8
+drained,"21 Ave & 80 St",15,1142,98.8
+drained,"34 Ave & 113 St",15,1143,98.8
+drained,"4 Ave & 72 St",15,1144,98.8
+drained,"67 St & Erik Pl",15,1145,98.8
+drained,"70 St & Ridge Blvd",15,1146,98.8
+drained,"Fulton Ave & St Paul's Pl",15,1147,98.8
+drained,"Lexington Ave & E 26 St",15,1148,98.8
+drained,"Ocean Ave & Crooke Ave",15,1149,98.8
+drained,"Shore Rd & 74 St",15,1150,98.8
+drained,"Shore Rd & 97 St",15,1151,98.8
+drained,"Sterling Pl & 5 Ave",15,1152,98.9
+drained,"Sumpter St & Fulton St",15,1153,98.9
+drained,"Walton Ave & E 153 St",15,1154,98.9
+drained,"Woodside Ave & Roosevelt Ave",15,1155,98.9
+drained,"2 Ave & E 125 St",14,1156,98.9
+drained,"32 Ave & 75 St",14,1157,98.9
+drained,"34 Ave & 108 St",14,1158,98.9
+drained,"72 St & Northern Blvd",14,1159,98.9
+drained,"Colonial Rd & 71 St",14,1160,98.9
+drained,"Cooper Ave & 65 Pl",14,1161,98.9
+drained,"E 170 St & Clay Ave",14,1162,98.9
+drained,"E Mosholu Pkwy & E 204 St",14,1163,98.9
+drained,"Eliot Ave & 60 Ln",14,1164,98.9
+drained,"Jerome Ave & W 184 St",14,1165,99.0
+drained,"Linden St & Knickerbocker Ave",14,1166,99.0
+drained,"Prospect Pl & Vanderbilt Ave",14,1167,99.0
+drained,"Putnam Ave & Wyckoff Ave",14,1168,99.0
+drained,"St Ann's Ave & E 144 St",14,1169,99.0
+drained,"St Nicholas Ave & W 155 St",14,1170,99.0
+drained,"Tibbett Ave & W 234 St",14,1171,99.0
+drained,"W 159 St & Edgecombe Ave",14,1172,99.0
+drained,"Waldron St & 108 St",14,1173,99.0
+drained,"20 Ave & Shore Blvd",13,1174,99.0
+drained,"36 Ave & 10 St",13,1175,99.0
+drained,"51 Ave & Van Loon St",13,1176,99.0
+drained,"55 St & 7 Ave",13,1177,99.0
+drained,"61 St & Laurel Hill Blvd",13,1178,99.1
+drained,"64 St & 3 Ave",13,1179,99.1
+drained,"85 St & Northern Blvd",13,1180,99.1
+drained,"99 St & 3 Ave",13,1181,99.1
+drained,"Ave C & McDonald Ave",13,1182,99.1
+drained,"Church Ave & E 42 St",13,1183,99.1
+drained,"Elmhurst Ave & Forley St",13,1184,99.1
+drained,"Hancock St & Wyckoff Ave",13,1185,99.1
+drained,"Linden Blvd & Nostrand Ave",13,1186,99.1
+drained,"Powers St & Olive St",13,1187,99.1
+drained,"Queens Blvd N & 75 Ave",13,1188,99.1
+drained,"98 St & 25 Ave",12,1189,99.1
+drained,"Amsterdam Ave & W 125 St",12,1190,99.1
+drained,"Bainbridge Ave & Bedford Park Blvd",12,1191,99.1
+drained,"Bergen St & Vanderbilt Ave",12,1192,99.2
+drained,"Colonial Rd & Wakeman Pl",12,1193,99.2
+drained,"Corona Ave & 90 St",12,1194,99.2
+drained,"Cortelyou Rd & E 34 St",12,1195,99.2
+drained,"David Sheridan Plaza & Broadway",12,1196,99.2
+drained,"Knickerbocker Ave & Moffat St",12,1197,99.2
+drained,"Macombs Rd & Featherbed Ln",12,1198,99.2
+drained,"Martense Ave & 108 St",12,1199,99.2
+drained,"Morris Ave & E Burnside Ave",12,1200,99.2
+drained,"Southern Blvd & E 175 St",12,1201,99.2
+drained,"St James Ave & 51 Ave",12,1202,99.2
+drained,"Webb Ave & W 190 St",12,1203,99.2
+drained,"Willow Ave & E 133 St",12,1204,99.2
+drained,"112 St & Northern Blvd",11,1205,99.2
+drained,"3 Ave & E 163 St",11,1206,99.2
+drained,"46 Ave & Junction Blvd",11,1207,99.3
+drained,"47 Ave & 104 St",11,1208,99.3
+drained,"50 St & 7 Ave",11,1209,99.3
+drained,"Carlton Ave & Greene Ave",11,1210,99.3
+drained,"Decatur Ave & E 197 St",11,1211,99.3
+drained,"E 5 St & Cooper Sq",11,1212,99.3
+drained,"Frederick Douglass Blvd & Harlem River Dr",11,1213,99.3
+drained,"Grand Concourse & E 184 St",11,1214,99.3
+drained,"Ithaca St & Baxter Ave",11,1215,99.3
+drained,"LaGuardia Pl & W 3 St",11,1216,99.3
+drained,"Lee Ave & Taylor St",11,1217,99.3
+drained,"Morris Ave & McClellan St",11,1218,99.3
+drained,"Park Pl & Vanderbilt Ave",11,1219,99.3
+drained,"Southern Blvd & E 172 St",11,1220,99.3
+drained,"107 St & 32 Ave",10,1221,99.3
+drained,"25 Ave & 96 St",10,1222,99.3
+drained,"56 Dr & 59 St",10,1223,99.3
+drained,"62 St & 43 Ave",10,1224,99.4
+drained,"86 St & 37 Ave",10,1225,99.4
+drained,"99 St & Astoria Blvd",10,1226,99.4
+drained,"College Ave & E 169 St",10,1227,99.4
+drained,"Dwight St & Dikeman St",10,1228,99.4
+drained,"Fort Washington Ave & W 183 St",10,1229,99.4
+drained,"Gleane St & Britton Ave",10,1230,99.4
+drained,"Grand Concourse & E 199 St",10,1231,99.4
+drained,"Grand Concourse & E 205 St",10,1232,99.4
+drained,"Macombs Pl & W 152 St",10,1233,99.4
+drained,"Park Ave & Marcy Ave",10,1234,99.4
+drained,"Pinehurst Ave & W 187 St",10,1235,99.4
+drained,"Ridge Blvd & 82 St",10,1236,99.4
+drained,"Rogers Pl & E 165 St",10,1237,99.4
+drained,"Rutland Rd & E 45 St",10,1238,99.4
+drained,"W 135 St & Lenox Terrace Pl",10,1239,99.4
+drained,"110 St & 66 Rd",9,1240,99.4
+drained,"23 St & 3 Ave",9,1241,99.4
+drained,"41 Ave & 67 St",9,1242,99.5
+drained,"5 Ave & 67 St",9,1243,99.5
+drained,"59 St & 5 Ave",9,1244,99.5
+drained,"60 Ave & Otis Ave",9,1245,99.5
+drained,"69 St & 38 Ave",9,1246,99.5
+drained,"76 St & 21 Ave",9,1247,99.5
+drained,"89 St & 3 Ave",9,1248,99.5
+drained,"99 St & 50 Ave",9,1249,99.5
+drained,"Bushwick Ave & McKibbin St",9,1250,99.5
+drained,"Church Ave & E 45 St",9,1251,99.5
+drained,"College Ave & E 170 St",9,1252,99.5
+drained,"Cypress Ave & St Felix Ave",9,1253,99.5
+drained,"Ditmars Blvd & 73 St",9,1254,99.5
+drained,"Douglass St & 3 Ave",9,1255,99.5
+drained,"E 115 St & Madison Ave",9,1256,99.5
+drained,"E 182 St & Park Ave",9,1257,99.5
+drained,"Kent Ave & N 7 St",9,1258,99.5
+drained,"Lefferts Ave & Schenectady Ave",9,1259,99.5
+drained,"Southern Blvd & E 142 St",9,1260,99.5
+drained,"St Johns Pl & Howard Ave",9,1261,99.5
+drained,"St Mary's St & Jackson Ave",9,1262,99.6
+drained,"Vernon Blvd & 41 Rd",9,1263,99.6
+drained,"Walton Ave & E 168 St",9,1264,99.6
+drained,"Whitney Ave & Ketcham Pl",9,1265,99.6
+drained,"Yankee Ferry Terminal",9,1266,99.6
+drained,"113 St & Jewel Ave",8,1267,99.6
+drained,"2 Ave & E 122 St",8,1268,99.6
+drained,"4 Ave & Shore Road Dr",8,1269,99.6
+drained,"47 Ave & 48 St",8,1270,99.6
+drained,"51 Ave & 61 St",8,1271,99.6
+drained,"57 Rd & 59 St",8,1272,99.6
+drained,"98 St & 64 Rd",8,1273,99.6
+drained,"Amsterdam Ave & W 180 St",8,1274,99.6
+drained,"Bailey Ave & W 229 St",8,1275,99.6
+drained,"Broadway & W 185 St",8,1276,99.6
+drained,"Brooklyn Ave & Snyder Ave",8,1277,99.6
+drained,"Cabrini Blvd & W 177 St",8,1278,99.6
+drained,"Carroll St & Washington Ave",8,1279,99.6
+drained,"Colonial Rd & 68 St",8,1280,99.6
+drained,"Colonial Rd & 89 St",8,1281,99.6
+drained,"E 178 St & Monterey Ave",8,1282,99.6
+drained,"E 92 St & Rutland Rd",8,1283,99.6
+drained,"Grand Concourse & E 171 St",8,1284,99.7
+drained,"Grand Concourse & E 203 St",8,1285,99.7
+drained,"Hull Ave & E Mosholu Pkwy N",8,1286,99.7
+drained,"Morgan Bike Mechanics",8,1287,99.7
+drained,"Pacific St & Sackman St",8,1288,99.7
+drained,"Smith St & 9 St",8,1289,99.7
+drained,"South Railroad Ave & Broadway",8,1290,99.7
+drained,"W 235 St & Independence Ave",8,1291,99.7
+drained,"Winthrop St & Nostrand Ave",8,1292,99.7
+drained,"2 Ave & E 96 St",7,1293,99.7
+drained,"39 Ave & 54 St",7,1294,99.7
+drained,"42 Ave & 108 St",7,1295,99.7
+drained,"67 Ave & Fresh Pond Rd",7,1296,99.7
+drained,"87 St & Roosevelt Ave",7,1297,99.7
+drained,"Amsterdam Ave & W 172 St",7,1298,99.7
+drained,"Austin St & 63 Dr",7,1299,99.7
+drained,"Brooklyn Ave & Beverley Rd",7,1300,99.7
+drained,"Corona Ave & 98 St",7,1301,99.7
+drained,"Cortelyou Rd & Albany Ave",7,1302,99.7
+drained,"Cypress Hills St & Otto Rd",7,1303,99.7
+drained,"Fort Hamilton Pkwy & 85 St",7,1304,99.7
+drained,"Fresh Pond Rd & Flushing Ave",7,1305,99.7
+drained,"Grand Ave & W Fordham Rd",7,1306,99.7
+drained,"Kingsbridge Terrace & W 230 St",7,1307,99.7
+drained,"Morgan Loading Docks",7,1308,99.7
+drained,"Narrows Ave & MacKay Pl",7,1309,99.8
+drained,"Nostrand Ave & Myrtle Ave",7,1310,99.8
+drained,"Riverside Dr & W 145 St",7,1311,99.8
+drained,"20 Ave & 21 St",6,1312,99.8
+drained,"34 Ave & 48 St",6,1313,99.8
+drained,"47 Ave & 109 St",6,1314,99.8
+drained,"53 Ave & 94 St",6,1315,99.8
+drained,"79 St & 5 Ave",6,1316,99.8
+drained,"92 St & 37 Ave",6,1317,99.8
+drained,"99 St & 35 Ave",6,1318,99.8
+drained,"Arthur Ave & E 183 St",6,1319,99.8
+drained,"Booth St & 68 Dr",6,1320,99.8
+drained,"E 165 St & Jerome Ave",6,1321,99.8
+drained,"E 167 St & Bryant Ave",6,1322,99.8
+drained,"Gerard Ave & McClellan St",6,1323,99.8
+drained,"Grand Concourse & E 166 St",6,1324,99.8
+drained,"Prospect Ave & E 151 St",6,1325,99.8
+drained,"Prospect Ave & Jennings St",6,1326,99.8
+drained,"Tilden Ave & Nostrand Ave",6,1327,99.8
+drained,"Utica Ave & E New York Ave",6,1328,99.8
+drained,"W 211 St & 10 Ave",6,1329,99.8
+drained,"Waterloo Pl & Crotona Park East",6,1330,99.8
+drained,"Willis Ave & E 143 St",6,1331,99.8
+drained,"Woodside Ave & 69 St",6,1332,99.8
+drained,"Yellowstone Blvd & 67 Rd",6,1333,99.8
+drained,"24 Ave & 87 St",5,1334,99.8
+drained,"57 St & 37 Ave",5,1335,99.8
+drained,"61 St & Borden Ave",5,1336,99.8
+drained,"66 Rd & 102 St",5,1337,99.8
+drained,"69 Ave & Queens Blvd N",5,1338,99.8
+drained,"93 St & Roosevelt Ave",5,1339,99.8
+drained,"Ditmars Blvd & 102 St",5,1340,99.9
+drained,"E 144 St & Brook Ave",5,1341,99.9
+drained,"E 54 St & Linden Blvd",5,1342,99.9
+drained,"Lenox Ave & W 146 St",5,1343,99.9
+drained,"Marble Hill Ave & W 227 St",5,1344,99.9
+drained,"Morris Ave & E 142 St",5,1345,99.9
+drained,"Myrtle Ave & Grove St",5,1346,99.9
+drained,"W 233 St & Albany Crescent",5,1347,99.9
+drained,"102 St & 34 Ave",4,1348,99.9
+drained,"30 Ave & 96 St",4,1349,99.9
+drained,"62 St & 4 Ave",4,1350,99.9
+drained,"64 St & 53 Dr",4,1351,99.9
+drained,"93 St & Northern Blvd",4,1352,99.9
+drained,"Bruckner Blvd & Faile St",4,1353,99.9
+drained,"Clay Ave & Claremont Pkwy",4,1354,99.9
+drained,"Crotona Park North & Prospect Ave",4,1355,99.9
+drained,"E 18 St & Church Ave",4,1356,99.9
+drained,"E 182 St & Belmont Ave",4,1357,99.9
+drained,"E New York Ave & Utica Ave",4,1358,99.9
+drained,"Eastern Pkwy & Ralph Ave",4,1359,99.9
+drained,"Jerome Ave & Anderson Ave",4,1360,99.9
+drained,"Longfellow Ave & E 165 St",4,1361,99.9
+drained,"Maurice Ave & 53 Dr",4,1362,99.9
+drained,"Nevins St & Schermerhorn St",4,1363,99.9
+drained,"Rockaway Pkwy & Rutland Rd",4,1364,99.9
+drained,"100 St & Humphreys St",3,1365,99.9
+drained,"108 St & 66 Rd",3,1366,99.9
+drained,"111 St & 37 Ave",3,1367,99.9
+drained,"21 St & 38 Ave",3,1368,99.9
+drained,"43 St & 37 Ave",3,1369,99.9
+drained,"65 St & Roosevelt Ave",3,1370,99.9
+drained,"98 St & 41 Ave",3,1371,99.9
+drained,"Aqueduct Ave & North St",3,1372,99.9
+drained,"Crotona Pkwy & Bronx Park S",3,1373,99.9
+drained,"Decatur Ave & Oliver Pl",3,1374,99.9
+drained,"E 133 St & Cypress Pl",3,1375,99.9
+drained,"E 161 St & Park Ave",3,1376,99.9
+drained,"E 169 St & Fox St",3,1377,99.9
+drained,"E Mosholu Pkwy & Van Cortlandt Ave E",3,1378,99.9
+drained,"Fulton Ave & E 172 St",3,1379,99.9
+drained,"Hoyt St & Warren St",3,1380,99.9
+drained,"Irwin Ave & W 232 St",3,1381,99.9
+drained,"Jerome Ave & E Gun Hill Rd",3,1382,99.9
+drained,"Lincoln Ave & E 138 St",3,1383,99.9
+drained,"Lorimer St & Harrison Ave",3,1384,99.9
+drained,"Pioneer St & Richards St",3,1385,99.9
+drained,"Queens Blvd & Albion Ave",3,1386,99.9
+drained,"Shore Rd & 86 St",3,1387,99.9
+drained,"Thomas S. Boyland St & Fulton St",3,1388,99.9
+drained,"Valentine Ave & E 181 St",3,1389,100.0
+drained,"Valentine Ave & E 183 St",3,1390,100.0
+drained,"Waldo Ave & Manhattan College Pkwy",3,1391,100.0
+drained,"Yellowstone Blvd & 68 Ave",3,1392,100.0
+drained,"100 St & 37 Ave",2,1393,100.0
+drained,"111 St & 49 Ave",2,1394,100.0
+drained,"114 St & 39 Ave",2,1395,100.0
+drained,"3 Ave & 81 St",2,1396,100.0
+drained,"3 Ave & 92 St",2,1397,100.0
+drained,"4 Ave & 87 St",2,1398,100.0
+drained,"48 St & 37 Ave",2,1399,100.0
+drained,"62 Ave & 102 St",2,1400,100.0
+drained,"77 St & 24 Ave",2,1401,100.0
+drained,"78 St & Ridge Blvd",2,1402,100.0
+drained,"91 St & 23 Ave",2,1403,100.0
+drained,"92 St & Astoria Blvd",2,1404,100.0
+drained,"Amsterdam Ave & W 175 St",2,1405,100.0
+drained,"Bainbridge Ave & E 206 St",2,1406,100.0
+drained,"E 106 St & Madison Ave",2,1407,100.0
+drained,"E 3 St & Cortelyou Rd",2,1408,100.0
+drained,"E 93 St & Winthrop St",2,1409,100.0
+drained,"E 95 St & Rutland Rd",2,1410,100.0
+drained,"Frederick Douglass Blvd & W 129 St",2,1411,100.0
+drained,"Metropolitan Ave & Meeker Ave",2,1412,100.0
+drained,"Schenectady Ave & Maple St",2,1413,100.0
+drained,"Snyder Ave & Schenectady Ave",2,1414,100.0
+drained,"W 31 St & 7 Ave",2,1415,100.0
+drained,"W Mosholu Pkwy S & Sedgwick Ave",2,1416,100.0
+drained,"24 St & 5 Ave",1,1417,100.0
+drained,"31 Ave & 61 St",1,1418,100.0
+drained,"4 Ave & 99 St",1,1419,100.0
+drained,"63 Dr & Booth St",1,1420,100.0
+drained,"64 Ave & 108 St",1,1421,100.0
+drained,"65 St & 2 Ave",1,1422,100.0
+drained,"65 St & Otto Rd",1,1423,100.0
+drained,"86 St & Ridge Blvd",1,1424,100.0
+drained,"96 St & Marine Ave",1,1425,100.0
+drained,"Bainbridge Ave & E 198 St",1,1426,100.0
+drained,"Clarkson Ave & E 91 St",1,1427,100.0
+drained,"E 167 St & Clay Ave",1,1428,100.0
+drained,"E 187 St & 3 Ave",1,1429,100.0
+drained,"E 196 St & Valentine Ave",1,1430,100.0
+drained,"E 49 St & Church Ave",1,1431,100.0
+drained,"E 52 St & Winthrop St",1,1432,100.0
+drained,"Franklin Ave & E 169 St",1,1433,100.0
+drained,"Henry Hudson Pkwy E & W 231 St",1,1434,100.0
+drained,"Lexington Ave & E 36 St",1,1435,100.0
+drained,"Metropolitan Ave & Bedford Ave ",1,1436,100.0
+drained,"Nelson Ave & W 172 St",1,1437,100.0
+drained,"Pacific St & Smith St",1,1438,100.0
+drained,"Perry Ave & E 204 St",1,1439,100.0
+drained,"Pitkin Ave & Grafton St",1,1440,100.0
+drained,"Ridge Blvd & 89 St",1,1441,100.0
+drained,"Schenectady Ave & Cortelyou Rd",1,1442,100.0
+drained,"Shore Rd & 4 Ave",1,1443,100.0
+drained,"Shore Rd & 80 St",1,1444,100.0
+drained,"Shore Rd & Narrows Ave",1,1445,100.0
+drained,"W Tremont Ave & Grand Ave",1,1446,100.0
+drained,"Walton Ave & E 183 St",1,1447,100.0
+filled,"9 Ave & W 33 St",2905,1,1.8
+filled,"E 47 St & Park Ave",2198,2,3.1
+filled,"Greenwich St & Hubert St",2126,3,4.4
+filled,"Broadway & W 25 St",1771,4,5.4
+filled,"Dock 72 Way & Market St",1617,5,6.4
+filled,"Broadway & E 19 St",1587,6,7.4
+filled,"E 40 St & Park Ave",1560,7,8.3
+filled,"E 40 St & 5 Ave",1536,8,9.2
+filled,"Greenwich St & W Houston St",1533,9,10.2
+filled,"E 47 St & 2 Ave",1431,10,11.0
+filled,"Park Ave & E 41 St",1420,11,11.9
+filled,"1 Ave & E 68 St",1387,12,12.7
+filled,"W 34 St & 11 Ave",1325,13,13.5
+filled,"E 56 St & 3 Ave",1310,14,14.3
+filled,"Madison Ave & E 26 St",1296,15,15.1
+filled,"Broadway & W 53 St",1292,16,15.9
+filled,"North Moore St & Greenwich St",1291,17,16.7
+filled,"E 17 St & Broadway",1247,18,17.4
+filled,"E 51 St & Lexington Ave",1240,19,18.2
+filled,"E 48 St & 3 Ave",1236,20,18.9
+filled,"Park Ave & E 40 St",1224,21,19.7
+filled,"Park Ave & E 42 St",1188,22,20.4
+filled,"Broadway & W 48 St",1185,23,21.1
+filled,"W 51 St & 7 Ave",1131,24,21.8
+filled,"W 18 St & 6 Ave",1128,25,22.5
+filled,"Broadway & W 38 St",1124,26,23.1
+filled,"Central Park S & 6 Ave",1122,27,23.8
+filled,"W 43 St & 6 Ave",1112,28,24.5
+filled,"W 44 St & 5 Ave",1084,29,25.1
+filled,"W 21 St & 6 Ave",1067,30,25.8
+filled,"W 51 St & 6 Ave",1065,31,26.4
+filled,"Broadway & W 29 St",1058,32,27.1
+filled,"10 Ave & W 14 St",1046,33,27.7
+filled,"W 47 St & 6 Ave",1046,34,28.3
+filled,"W 54 St & 6 Ave",1031,35,29.0
+filled,"7 Ave & W 55 St",1025,36,29.6
+filled,"6 Ave & W 45 St",999,37,30.2
+filled,"E 48 St & 5 Ave",967,38,30.8
+filled,"Broadway & E 21 St",933,39,31.3
+filled,"W 37 St & 5 Ave",926,40,31.9
+filled,"Cooper Square & Astor Pl",899,41,32.4
+filled,"E 24 St & Park Ave S",899,42,33.0
+filled,"Park Pl & Church St",890,43,33.5
+filled,"Liberty St & Broadway",874,44,34.0
+filled,"Centre St & Worth St",865,45,34.6
+filled,"W 33 St & 10 Ave",861,46,35.1
+filled,"7 Ave & Central Park South",860,47,35.6
+filled,"6 Ave & Broome St",842,48,36.1
+filled,"W 20 St & 5 Ave",837,49,36.6
+filled,"Lafayette St & Grand St",836,50,37.1
+filled,"W 37 St & Broadway",834,51,37.6
+filled,"Broadway & W 41 St",823,52,38.1
+filled,"E 27 St & Park Ave S",823,53,38.6
+filled,"E 58 St & Madison Ave",812,54,39.1
+filled,"W 42 St & 6 Ave",809,55,39.6
+filled,"5 Ave & E 63 St",795,56,40.1
+filled,"E 53 St & Lexington Ave",794,57,40.6
+filled,"W 51 St & Rockefeller Plaza",787,58,41.0
+filled,"5 Ave & E 30 St",782,59,41.5
+filled,"E 16 St & 5 Ave",751,60,42.0
+filled,"E 43 St & Madison Ave",750,61,42.4
+filled,"W 56 St & 6 Ave",748,62,42.9
+filled,"W 52 St & 6 Ave",745,63,43.3
+filled,"E 33 St & 5 Ave",742,64,43.8
+filled,"W 48 St &  Rockefeller Plaza",738,65,44.2
+filled,"Broadway & W 58 St",736,66,44.7
+filled,"W 16 St & The High Line",732,67,45.1
+filled,"Madison Ave & E 51 St",731,68,45.5
+filled,"W 30 St & 10 Ave",730,69,46.0
+filled,"E 61 St & Madison Ave",726,70,46.4
+filled,"E 58 St & 3 Ave",723,71,46.9
+filled,"3 Ave & E 62 St",701,72,47.3
+filled,"E 50 St & Park Ave",690,73,47.7
+filled,"W 55 St & 6 Ave",674,74,48.1
+filled,"W 52 St & 5 Ave",670,75,48.5
+filled,"N 7 St & Driggs Ave",666,76,48.9
+filled,"Mercer St & Spring St",665,77,49.3
+filled,"Hudson St & N Moore St",661,78,49.7
+filled,"Centre St & Chambers St",658,79,50.1
+filled,"Broadway & E 14 St",641,80,50.5
+filled,"W 27 St & 6 Ave",636,81,50.9
+filled,"Spring St & Hudson St",631,82,51.3
+filled,"E 27 St & 1 Ave",629,83,51.7
+filled,"8 Ave & W 49 St",628,84,52.0
+filled,"E 53 St & 3 Ave",625,85,52.4
+filled,"Murray St & West St",622,86,52.8
+filled,"Vesey Pl & River Terrace",621,87,53.2
+filled,"E 44 St & Lexington Ave",619,88,53.5
+filled,"E 20 St & Park Ave",618,89,53.9
+filled,"Fulton St & Broadway",616,90,54.3
+filled,"Washington St & Laight St",610,91,54.6
+filled,"Old Slip & South St",599,92,55.0
+filled,"W 25 St & 6 Ave",589,93,55.4
+filled,"E 46 St & Madison Ave",586,94,55.7
+filled,"1 Ave & E 44 St",579,95,56.1
+filled,"Grand St & Greene St",576,96,56.4
+filled,"W 34 St & Hudson Blvd E",571,97,56.8
+filled,"5 St & Market St",565,98,57.1
+filled,"King St & Varick St",559,99,57.4
+filled,"E 45 St & 3 Ave",544,100,57.8
+filled,"11 Ave & W 27 St",543,101,58.1
+filled,"Greene St & Prince St",529,102,58.4
+filled,"W Broadway & Spring St",529,103,58.7
+filled,"Fulton St & Adams St",514,104,59.1
+filled,"Lispenard St & Broadway",514,105,59.4
+filled,"Warren St & W Broadway",507,106,59.7
+filled,"E 53 St & Madison Ave",506,107,60.0
+filled,"44 Dr & 21 St",505,108,60.3
+filled,"Willoughby St & Fleet St",505,109,60.6
+filled,"Vernon Blvd & 50 Ave",497,110,60.9
+filled,"Lafayette St & Jersey St",495,111,61.2
+filled,"W 26 St & 10 Ave",492,112,61.5
+filled,"Barclay St & Church St",482,113,61.8
+filled,"University Pl & E 14 St",479,114,62.1
+filled,"Hudson Blvd W & W 36 St",471,115,62.3
+filled,"Lawrence St & Willoughby St",469,116,62.6
+filled,"Cleveland Pl & Spring St",462,117,62.9
+filled,"W Broadway & Watts St",462,118,63.2
+filled,"Front St & Washington St",456,119,63.5
+filled,"Front St & Pine St",455,120,63.7
+filled,"Laight St & Hudson St",452,121,64.0
+filled,"Howard St & Lafayette St",442,122,64.3
+filled,"Main St & Plymouth St",441,123,64.5
+filled,"Reade St & Broadway",437,124,64.8
+filled,"10 Ave & W 28 St",436,125,65.1
+filled,"Liberty St & Nassau St",434,126,65.3
+filled,"Driggs Ave & N 9 St",432,127,65.6
+filled,"8 Ave & W 55 St",431,128,65.9
+filled,"Wyckoff Ave & Gates Ave",426,129,66.1
+filled,"Pearl St & Whitehall St",425,130,66.4
+filled,"Plaza St West & Flatbush Ave",424,131,66.6
+filled,"Mercer St & Bleecker St",414,132,66.9
+filled,"Hudson St & W 13 St",412,133,67.1
+filled,"Jay St & York St",410,134,67.4
+filled,"E 44 St & 2 Ave",408,135,67.6
+filled,"Lexington Ave & E 24 St",393,136,67.9
+filled,"Eastern Pkwy & Franklin Ave (NE Corner)",383,137,68.1
+filled,"Broad St & Bridge St",378,138,68.3
+filled,"W 36 St & 7 Ave",365,139,68.5
+filled,"E 51 St & 2 Ave",357,140,68.8
+filled,"Berry St & N 8 St",351,141,69.0
+filled,"W 29 St & 9 Ave",351,142,69.2
+filled,"E 16 St & Irving Pl",349,143,69.4
+filled,"William St & Pine St",348,144,69.6
+filled,"E 47 St & 1 Ave",345,145,69.8
+filled,"Bleecker St & Crosby St",344,146,70.0
+filled,"Chauncey St & Stuyvesant Ave",343,147,70.2
+filled,"Murray St & Greenwich St",343,148,70.4
+filled,"E 66 St & Madison Ave",338,149,70.6
+filled,"Broadway & W 36 St",334,150,70.8
+filled,"W 35 St & 9 Ave",333,151,71.0
+filled,"E 39 St & Lexington Ave",332,152,71.2
+filled,"Varick St & Watts St",331,153,71.4
+filled,"10 Ave & W 34 St",330,154,71.6
+filled,"River Ter & Warren St",330,155,71.8
+filled,"Fulton St & Utica Ave",328,156,72.0
+filled,"Broadway & 74 St",322,157,72.2
+filled,"Broadway & Morris St",315,158,72.4
+filled,"E 63 St & 3 Ave",314,159,72.6
+filled,"W 116 St & Amsterdam Ave",313,160,72.8
+filled,"6 Ave & Walker St",312,161,73.0
+filled,"E 30 St & Park Ave S",307,162,73.2
+filled,"Murray St & West St (NW Corner)",306,163,73.4
+filled,"Water St & Fletcher St",306,164,73.5
+filled,"Duffield St & Willoughby St",302,165,73.7
+filled,"Hanson Pl & Ashland Pl",301,166,73.9
+filled,"MacDougal St & Prince St",300,167,74.1
+filled,"31 St & Newtown Ave",299,168,74.3
+filled,"Montague St & Clinton St",299,169,74.5
+filled,"Watts St & Greenwich St",299,170,74.6
+filled,"Atlantic Ave & Fort Greene Pl",298,171,74.8
+filled,"W 56 St & 8 Ave",293,172,75.0
+filled,"E 35 St & Madison Ave",292,173,75.2
+filled,"Vesey St & West St",291,174,75.3
+filled,"Walker St & Baxter St",291,175,75.5
+filled,"E 15 St & 5 Ave",290,176,75.7
+filled,"E 55 St & 2 Ave",289,177,75.9
+filled,"30 St & 48 Ave",288,178,76.0
+filled,"Spruce St & Nassau St",286,179,76.2
+filled,"W 168 St & Fort Washington Ave",283,180,76.4
+filled,"74 St & 37 Ave",282,181,76.6
+filled,"N 10 St & Berry St",282,182,76.7
+filled,"E 32 St & Park Ave",279,183,76.9
+filled,"Park Pl & Carlton Ave",279,184,77.1
+filled,"Jay St & Tech Pl",277,185,77.2
+filled,"W 40 St & 7 Ave",276,186,77.4
+filled,"7 Ave & Park Pl",271,187,77.6
+filled,"47 Ave & 31 St",264,188,77.7
+filled,"Wythe Ave & N 13 St",263,189,77.9
+filled,"Chauncey St & Malcolm X Blvd",262,190,78.0
+filled,"Broadway & W 37 St",259,191,78.2
+filled,"Forsyth St & Grand St",253,192,78.3
+filled,"Washington Pl & Broadway",249,193,78.5
+filled,"31 St & Thomson Ave",248,194,78.6
+filled,"Steinway St & Broadway",245,195,78.8
+filled,"Franklin St & W Broadway",236,196,78.9
+filled,"Harrison St & Hudson St",236,197,79.1
+filled,"61 St & 39 Ave",234,198,79.2
+filled,"Albany St & Greenwich St",234,199,79.4
+filled,"Willoughby Ave & Wyckoff Ave",232,200,79.5
+filled,"8 Ave & W 16 St",231,201,79.6
+filled,"E Fordham Rd & Webster Ave",231,202,79.8
+filled,"W 27 St & 7 Ave",230,203,79.9
+filled,"Bond St & Fulton St",227,204,80.1
+filled,"West St & Liberty St",227,205,80.2
+filled,"Broadway & 31 St",221,206,80.3
+filled,"Macon St & Nostrand Ave",221,207,80.5
+filled,"Pearl St & Hanover Square",217,208,80.6
+filled,"Wyckoff Ave & Stanhope St",216,209,80.7
+filled,"5 Ave & E 72 St",210,210,80.9
+filled,"36 St & 3 Ave",209,211,81.0
+filled,"Jackson Ave & 50 Ave",208,212,81.1
+filled,"61 St & Woodside Ave",204,213,81.2
+filled,"Verona Pl & Fulton St",202,214,81.4
+filled,"49 Ave & 21 St",200,215,81.5
+filled,"Broadway & Battery Pl",200,216,81.6
+filled,"Washington Pl & Greene St",198,217,81.7
+filled,"N 6 St & Bedford Ave",197,218,81.8
+filled,"Borden Ave & Review Ave",196,219,81.9
+filled,"W 116 St & Broadway",194,220,82.1
+filled,"Sands St & Jay St",193,221,82.2
+filled,"Broadway & W 168 St",192,222,82.3
+filled,"Hart St & Wyckoff Ave",190,223,82.4
+filled,"8 Ave & W 31 St",188,224,82.5
+filled,"21 St & 43 Ave",187,225,82.6
+filled,"72 St & Broadway",187,226,82.8
+filled,"Adams St & Prospect St",186,227,82.9
+filled,"Cadman Plaza E & Red Cross Pl",185,228,83.0
+filled,"DeKalb Ave & Hudson Ave",184,229,83.1
+filled,"Vernon Blvd & 47 Rd",184,230,83.2
+filled,"45 Ave & 21 St",183,231,83.3
+filled,"Queens Plaza North & Crescent St",182,232,83.4
+filled,"E 67 St & Park Ave",181,233,83.5
+filled,"E 70 St & Madison Ave",181,234,83.6
+filled,"N 11 St & Kent Ave",178,235,83.7
+filled,"48 St & Broadway",176,236,83.9
+filled,"N 9 St & Wythe Ave",175,237,84.0
+filled,"Clinton St & Joralemon St",174,238,84.1
+filled,"Cadman Plaza E & Tillary St",172,239,84.2
+filled,"Dock St & Front St",172,240,84.3
+filled,"McKibbin St & Bogart St",170,241,84.4
+filled,"Schermerhorn St & Hoyt St",170,242,84.5
+filled,"31 St & Ditmars Blvd",168,243,84.6
+filled,"6 Ave & W 34 St",168,244,84.7
+filled,"8 Ave & W 52 St",168,245,84.8
+filled,"Melrose Ave & E 150 St",168,246,84.9
+filled,"21 St & Queens Plaza North",167,247,85.0
+filled,"South St & Broad St",167,248,85.1
+filled,"23 Ave & 31 St",165,249,85.2
+filled,"11 St & 44 Rd",164,250,85.3
+filled,"Church St & Worth St",162,251,85.4
+filled,"E 56 St & Madison Ave",159,252,85.5
+filled,"W 35 St & 8 Ave",157,253,85.6
+filled,"5 St & 51 Ave",155,254,85.7
+filled,"Waterbury St & Stagg St",155,255,85.8
+filled,"5 Ave & E 103 St",154,256,85.9
+filled,"E 102 St & Park Ave",154,257,85.9
+filled,"Sigourney St & Columbia St",150,258,86.0
+filled,"Front St & Jay St",148,259,86.1
+filled,"8 Ave & W 38 St",147,260,86.2
+filled,"Lafayette Ave & Ft Greene Pl",147,261,86.3
+filled,"Stagg St & Morgan Ave",147,262,86.4
+filled,"W 48 St & Rockefeller Plaza",147,263,86.5
+filled,"31 Pl & Hunters Point Ave",146,264,86.6
+filled,"Old Fulton St",146,265,86.7
+filled,"W Broadway & W Houston St",145,266,86.7
+filled,"44 Dr & Jackson Ave",144,267,86.8
+filled,"Norman St & Wyckoff Ave",144,268,86.9
+filled,"E 97 St & Madison Ave",143,269,87.0
+filled,"N 5 St & Wythe Ave",143,270,87.1
+filled,"Brevoort Pl & Bedford Ave",141,271,87.2
+filled,"Bridge St & Front St",140,272,87.3
+filled,"Cliff St & Fulton St",140,273,87.3
+filled,"W 24 St & 7 Ave",140,274,87.4
+filled,"Bridge St & York St",136,275,87.5
+filled,"Herkimer St & New York Ave",134,276,87.6
+filled,"31 St & Astoria Blvd",133,277,87.7
+filled,"Sands St Gate",131,278,87.8
+filled,"Wyckoff Ave & Jefferson St",131,279,87.8
+filled,"W 120 St & Claremont Ave",130,280,87.9
+filled,"W 13 St & 5 Ave",130,281,88.0
+filled,"Wilson Ave & Moffat St",130,282,88.1
+filled,"E 123 St & Lexington Ave",128,283,88.1
+filled,"36 St & 4 Ave",126,284,88.2
+filled,"Courtlandt Ave & E 149 St",126,285,88.3
+filled,"Mott St & Prince St",126,286,88.4
+filled,"11 St & 43 Ave",125,287,88.5
+filled,"28 St & 41 Ave",124,288,88.5
+filled,"41 Ave & 77 St",124,289,88.6
+filled,"Park Ave & E 124 St",124,290,88.7
+filled,"Convent Ave & W 135 St",122,291,88.8
+filled,"31 St & Hoyt Ave N",121,292,88.8
+filled,"31 St & Northern Blvd",119,293,88.9
+filled,"E 188 St & Creston Ave",119,294,89.0
+filled,"E 98 St & Park Ave",117,295,89.0
+filled,"Gramercy Park N & Gramercy Park E",117,296,89.1
+filled,"38 St & Northern Blvd",116,297,89.2
+filled,"2 Ave & 36 St",115,298,89.2
+filled,"39 St & 2 Ave",115,299,89.3
+filled,"2 Ave & 32 St",113,300,89.4
+filled,"33 St & Queens Blvd",110,301,89.5
+filled,"Jefferson St & Cypress Ave",109,302,89.5
+filled,"Pearl St & York St",109,303,89.6
+filled,"W 165 St & Fort Washington Ave",109,304,89.7
+filled,"29 St & Skillman Ave",108,305,89.7
+filled,"5 Ave & E 78 St",108,306,89.8
+filled,"Greenwich St & Rector St",108,307,89.8
+filled,"34 St & 38 Ave",107,308,89.9
+filled,"University Ave & Macombs Rd",107,309,90.0
+filled,"Hudson St & Reade St",106,310,90.0
+filled,"Schermerhorn St & Court St",106,311,90.1
+filled,"56 St & 2 Ave",105,312,90.2
+filled,"7 St & 3 Ave",105,313,90.2
+filled,"Carlton Ave & Flushing Ave",104,314,90.3
+filled,"Stewart Ave & Johnson Ave",104,315,90.4
+filled,"Amsterdam Ave & W 119 St",103,316,90.4
+filled,"Clarkson Ave & E 40 St",103,317,90.5
+filled,"Metropolitan Ave & Stewart Ave",103,318,90.5
+filled,"Gold St & Frankfort St",102,319,90.6
+filled,"4 Ave & 26 St",101,320,90.7
+filled,"E 149 St & Morris Ave",100,321,90.7
+filled,"W 41 St & 8 Ave",100,322,90.8
+filled,"3 Ave & Schermerhorn St",98,323,90.8
+filled,"Grand Concourse & E 144 St",98,324,90.9
+filled,"Bradley Ave & Greenpoint Ave",97,325,91.0
+filled,"Davis St & Jackson Ave",97,326,91.0
+filled,"Queens Blvd N & 71 Ave",96,327,91.1
+filled,"Devoe St & Morgan Ave",95,328,91.1
+filled,"Van Sinderen Ave & Truxton St",95,329,91.2
+filled,"Water St & Gouverneur Ln",94,330,91.3
+filled,"Roosevelt Island Tramway",93,331,91.3
+filled,"49 Ave & 27 St",92,332,91.4
+filled,"33 St & 47 Ave",90,333,91.4
+filled,"58 St & Pier 4",90,334,91.5
+filled,"E 43 St & 2 Ave",90,335,91.5
+filled,"10 St & 2 Ave",89,336,91.6
+filled,"Bergen St & Flatbush Ave",88,337,91.6
+filled,"Review Ave & Greenpoint Ave",88,338,91.7
+filled,"E 161 St & River Ave",87,339,91.7
+filled,"Kent Ave & N 3 St",87,340,91.8
+filled,"3 Ave & E Tremont Ave",86,341,91.8
+filled,"E 76 St & Park Ave",86,342,91.9
+filled,"Grand Ave & 55 St",86,343,91.9
+filled,"Borden Ave & 25 St",85,344,92.0
+filled,"N Portland Ave & Flushing Ave",83,345,92.1
+filled,"Richards St & Delavan St",83,346,92.1
+filled,"W 20 St & 7 Ave",83,347,92.2
+filled,"Kent Ave & Grand St",82,348,92.2
+filled,"W 36 St & 9 Ave",82,349,92.2
+filled,"Broadway & W 242 St",80,350,92.3
+filled,"Icahn Stadium Plaza",80,351,92.3
+filled,"Lewis Ave & Fulton St",80,352,92.4
+filled,"Broadway & W 131 St",79,353,92.4
+filled,"E 11 St & Broadway",79,354,92.5
+filled,"40 St & Queens Blvd",78,355,92.5
+filled,"Duane St & Hudson St",78,356,92.6
+filled,"Maiden Ln & Pearl St",78,357,92.6
+filled,"3 St & 3 Ave",76,358,92.7
+filled,"35 Ave & 37 St",76,359,92.7
+filled,"84 St & Roosevelt Ave",75,360,92.8
+filled,"Eastern Pkwy & Franklin Ave (SW Corner)",75,361,92.8
+filled,"41 Ave & 80 St",74,362,92.9
+filled,"Front St & Gold St",74,363,92.9
+filled,"Jackson Ave & 46 Rd",74,364,92.9
+filled,"N 12 St & Bedford Ave",73,365,93.0
+filled,"111 St & Roosevelt Ave",72,366,93.0
+filled,"4 Ave & 9 St",72,367,93.1
+filled,"Warren St & Roosevelt Ave",72,368,93.1
+filled,"8 Ave & W 33 St",71,369,93.2
+filled,"Kenmare St & Elizabeth St",71,370,93.2
+filled,"Broadway & 51 St",70,371,93.3
+filled,"9 Ave & W 18 St",69,372,93.3
+filled,"Bus Slip & State St",69,373,93.3
+filled,"South End Ave & Albany St",69,374,93.4
+filled,"5 Ave & 37 St",68,375,93.4
+filled,"Berkeley Pl & 7 Ave",67,376,93.5
+filled,"Clarkson Ave & E 37 St",67,377,93.5
+filled,"E 1 St & Bowery",67,378,93.5
+filled,"57 Rd & 58 St",66,379,93.6
+filled,"Bronx Shore Comfort Station",66,380,93.6
+filled,"55 St & Northern Blvd",65,381,93.7
+filled,"Lexington Ave & E 127 St",65,382,93.7
+filled,"36 St & 47 Ave",64,383,93.7
+filled,"9 St & 44 Rd",64,384,93.8
+filled,"E 103 St & Lexington Ave",64,385,93.8
+filled,"Van Brunt St & Van Dyke St",64,386,93.9
+filled,"Westchester Ave & Southern Blvd",63,387,93.9
+filled,"10 St & 7 Ave",62,388,93.9
+filled,"34 St & 48 Ave",62,389,94.0
+filled,"45 Rd & 11 St",62,390,94.0
+filled,"W 20 St & 11 Ave",62,391,94.0
+filled,"E 147 St & Bergen Ave",61,392,94.1
+filled,"Verveelen Pl & Broadway",61,393,94.1
+filled,"Amsterdam Ave & W 136 St",60,394,94.1
+filled,"Concourse Village West & E 156 St",60,395,94.2
+filled,"Flushing Ave & Clermont Ave",60,396,94.2
+filled,"Intervale Ave & Westchester Ave",60,397,94.3
+filled,"Keegan Rd & 2 Ave",60,398,94.3
+filled,"Graham Ave & Conselyea St",59,399,94.3
+filled,"Pier 40 - Hudson River Park",59,400,94.4
+filled,"Shore Pkwy Greenway & Bay Ridge Ave",59,401,94.4
+filled,"Amsterdam Ave & W 167 St",58,402,94.4
+filled,"Harrison Pl & Porter Ave",58,403,94.5
+filled,"3 Ave & E 189 St",57,404,94.5
+filled,"Eastern Pkwy & Kingston Ave",57,405,94.5
+filled,"Summerfield St & Cypress Ave",57,406,94.6
+filled,"Queens Blvd N & 63 Rd",56,407,94.6
+filled,"36 St & Queens Blvd",55,408,94.6
+filled,"57 St & 1 Ave",55,409,94.7
+filled,"Coffey St & Ferris St",55,410,94.7
+filled,"E 149 St & Park Ave",55,411,94.7
+filled,"Kingston Ave & Carroll St",55,412,94.8
+filled,"White St & Johnson Ave",55,413,94.8
+filled,"E 72 St & Park Ave",54,414,94.8
+filled,"Railroad Ave & Kay Ave",54,415,94.9
+filled,"Skillman Ave & 43 Ave",54,416,94.9
+filled,"St Nicholas Terrace & Convent Ave",54,417,94.9
+filled,"36 St & Hunters Point Ave",53,418,95.0
+filled,"48 Ave & 5 St",53,419,95.0
+filled,"Grand Concourse & E 161 St",53,420,95.0
+filled,"Greenpoint Ave & Monitor St",53,421,95.1
+filled,"Myrtle Ave & Linden St",53,422,95.1
+filled,"Park Ave & Marcus Garvey Blvd",53,423,95.1
+filled,"47 Ave & Skillman Ave",52,424,95.2
+filled,"55 Dr & Maurice Ave",52,425,95.2
+filled,"57 St & Grand Ave",52,426,95.2
+filled,"E 184 St & 3 Ave",52,427,95.3
+filled,"Graham Ave & Withers St",52,428,95.3
+filled,"Great Jones St",52,429,95.3
+filled,"White St & Moore St",52,430,95.4
+filled,"Eastern Pkwy & Washington Ave",51,431,95.4
+filled,"Queens Blvd S & 71 Ave",51,432,95.4
+filled,"Tiebout Ave & E Fordham Rd",51,433,95.4
+filled,"Warren St & Smith St",51,434,95.5
+filled,"37 Ave & 35 St",50,435,95.5
+filled,"42 St & 1 Ave",50,436,95.5
+filled,"45 St & 4 Ave",50,437,95.6
+filled,"53 St & 2 Ave",50,438,95.6
+filled,"Plaza Dr & W 170 St",50,439,95.6
+filled,"E 165 St & Fox St",49,440,95.7
+filled,"Mets Plaza at Citi Field",49,441,95.7
+filled,"St Johns Pl & Utica Ave",49,442,95.7
+filled,"Windsor Pl & Howard Pl",49,443,95.7
+filled,"Metropolitan Ave & Vandervoort Ave",48,444,95.8
+filled,"10 Ave & W 207 St",47,445,95.8
+filled,"6 Ave & 9 St",47,446,95.8
+filled,"Myrtle Ave & Lewis Ave",47,447,95.9
+filled,"Walton Ave & E 176 St",47,448,95.9
+filled,"Austin St & 70 Rd",46,449,95.9
+filled,"Brook Ave & E 138 St",46,450,95.9
+filled,"Jerome Ave & W Fordham Rd",46,451,96.0
+filled,"River Ave & E 151 St",46,452,96.0
+filled,"Steinway St & 19 Ave",46,453,96.0
+filled,"Clarkson Ave & Nostrand Ave",45,454,96.1
+filled,"Dwight St & Van Dyke St",45,455,96.1
+filled,"Eastern Pkwy & Schenectady Ave",45,456,96.1
+filled,"Fulton St & William St",45,457,96.1
+filled,"Montrose Ave & Bushwick Ave",45,458,96.2
+filled,"Tompkins Ave & Hopkins St",45,459,96.2
+filled,"W 225 St & Exterior St",45,460,96.2
+filled,"59 St & 4 Ave",44,461,96.2
+filled,"Ditmars Blvd & 94 St",44,462,96.3
+filled,"Broadway & Whipple St",43,463,96.3
+filled,"Peck Slip & South St",43,464,96.3
+filled,"Wales Ave & E 147 St",43,465,96.3
+filled,"Wallabout St & Kent Ave",43,466,96.4
+filled,"Eastern Pkwy & Brooklyn Ave",42,467,96.4
+filled,"Grand St & Elizabeth St",42,468,96.4
+filled,"Greene Ave & Myrtle Ave",42,469,96.4
+filled,"Henry St & Bay St",42,470,96.5
+filled,"Madison Ave & E 99 St",42,471,96.5
+filled,"Riverdale Ave & W 263 St",42,472,96.5
+filled,"Skillman Ave & Honeywell St",42,473,96.6
+filled,"Washington St & Gansevoort St",42,474,96.6
+filled,"12 Ave & W 125 St",41,475,96.6
+filled,"E 191 St & Bathgate Ave",41,476,96.6
+filled,"Nassau St & Navy St",41,477,96.7
+filled,"St Ann's Ave & Westchester Ave",41,478,96.7
+filled,"65 St & Broadway",40,479,96.7
+filled,"New Utrecht Ave & 9 Ave",40,480,96.7
+filled,"1 Ave & E 42 St",39,481,96.7
+filled,"Barry St & Tiffany St",39,482,96.8
+filled,"Broadway & W 238 St",39,483,96.8
+filled,"E 138 St & Park Ave",39,484,96.8
+filled,"Lenox Ave & W 126 St",39,485,96.8
+filled,"24 St & 41 Ave",38,486,96.9
+filled,"Adam Clayton Powell Blvd & W 151 St",38,487,96.9
+filled,"Andrew Ave N & Hall of Fame Tce",38,488,96.9
+filled,"Coffey St & Conover St",38,489,96.9
+filled,"Crotona Ave & E 179 St",38,490,97.0
+filled,"Ashland Pl & Dekalb Ave",37,491,97.0
+filled,"Flatbush Ave & Lincoln Rd",37,492,97.0
+filled,"Fort Washington Ave & W 173 St",37,493,97.0
+filled,"Goble Pl & Macombs Rd",37,494,97.0
+filled,"Morton St & Greenwich St",37,495,97.1
+filled,"36 St & Ditmars Blvd",36,496,97.1
+filled,"Bulova Ave & Brooklyn Queens Expressway W",36,497,97.1
+filled,"Goulden Ave & Bedford Park Blvd",36,498,97.1
+filled,"Grand Concourse & E Mount Eden Ave",36,499,97.2
+filled,"Union St & 4 Ave",36,500,97.2
+filled,"10 St & 5 Ave",35,501,97.2
+filled,"54 St & 37 Ave",35,502,97.2
+filled,"Division St & Bowery",35,503,97.2
+filled,"University Pl & E 8 St",35,504,97.3
+filled,"Crotona Ave & E Fordham Rd",34,505,97.3
+filled,"Grand Army Plaza & Plaza St West",34,506,97.3
+filled,"31 St & 21 Ave",33,507,97.3
+filled,"Southern Blvd & E 187 St",33,508,97.3
+filled,"Van Sinderen Ave & Atlantic Ave",33,509,97.4
+filled,"108 St & Jewel Ave",32,510,97.4
+filled,"20 Ave & 31 St",32,511,97.4
+filled,"37 St & Fort Hamilton Pkwy",32,512,97.4
+filled,"52 St & 6 Ave",32,513,97.4
+filled,"Brooklyn Bridge Park - Pier 2",32,514,97.5
+filled,"Grand St & Wythe Ave",32,515,97.5
+filled,"Jerome Ave & Bedford Park Blvd E",32,516,97.5
+filled,"Prospect Pl & 6 Ave",32,517,97.5
+filled,"Wyckoff Ave & Cooper Ave",32,518,97.5
+filled,"10 Ave & W 202 St",31,519,97.6
+filled,"Fulton Ave & E 168 St",31,520,97.6
+filled,"Kappock St & Independence Ave",31,521,97.6
+filled,"South St & Gouverneur Ln",31,522,97.6
+filled,"South St & Whitehall St",31,523,97.6
+filled,"Suydam St & St Nicholas Ave",31,524,97.6
+filled,"W 17 St & 7 Ave",31,525,97.7
+filled,"4 Ave & 17 St",30,526,97.7
+filled,"E 138 St & Grand Concourse",30,527,97.7
+filled,"Flushing Ave & Woodward Ave",30,528,97.7
+filled,"103 St & 41 Ave",29,529,97.7
+filled,"E 149 St & Eagle Ave",29,530,97.8
+filled,"New York Ave & Lenox Rd",29,531,97.8
+filled,"S 2 St & Kent Ave",29,532,97.8
+filled,"Sheridan Ave & E 172 St",29,533,97.8
+filled,"W 37 St & 10 Ave",29,534,97.8
+filled,"24 St & 38 Ave",28,535,97.8
+filled,"34 St & 5 Ave",28,536,97.9
+filled,"49 St & 25 Ave",28,537,97.9
+filled,"E 138 St & Willow Ave",28,538,97.9
+filled,"E 54 St & 1 Ave",28,539,97.9
+filled,"Irving Ave & Palmetto St",28,540,97.9
+filled,"W 20 St & 10 Ave",28,541,97.9
+filled,"Washington Ave & Empire Blvd",28,542,98.0
+filled,"23 Rd & 31 St",27,543,98.0
+filled,"40 St & 3 Ave",27,544,98.0
+filled,"E 153 St & E 157 St",27,545,98.0
+filled,"Flushing Ave & Vanderbilt Ave",27,546,98.0
+filled,"Hazen St & 20 Ave",27,547,98.0
+filled,"Queens Blvd & Broadway",27,548,98.1
+filled,"Sunken Meadow Comfort Station",27,549,98.1
+filled,"Walton Ave & E 151 St",27,550,98.1
+filled,"30 St & 4 Ave",26,551,98.1
+filled,"39 Ave & 99 St",26,552,98.1
+filled,"Elmhurst Ave & Roosevelt Ave",26,553,98.1
+filled,"Jerome Ave & W 195 St",26,554,98.2
+filled,"Longwood Ave & Southern Blvd",26,555,98.2
+filled,"Mount Eden Pkwy & Eastburn Ave",26,556,98.2
+filled,"New York Ave & Hawthorne St",26,557,98.2
+filled,"Queens Blvd & 56 Ave",26,558,98.2
+filled,"Southpoint Park",26,559,98.2
+filled,"Walnut Ave & E 136 St",26,560,98.3
+filled,"Botanical Sq & Webster Ave",25,561,98.3
+filled,"Featherbed Ln & Jerome Ave",25,562,98.3
+filled,"Inwood Ave & W 170 St",25,563,98.3
+filled,"N 15 St & Wythe Ave",25,564,98.3
+filled,"Shea Rd & Boat Basin Pl",25,565,98.3
+filled,"Steuben Ave & E 210 St",25,566,98.3
+filled,"23 Ave & 83 St",24,567,98.4
+filled,"56 Ave & 92 St",24,568,98.4
+filled,"Church Ave & Nostrand Ave",24,569,98.4
+filled,"Davidson Ave & W Burnside Ave",24,570,98.4
+filled,"Knickerbocker Ave & Thames St",24,571,98.4
+filled,"President St & 4 Ave",24,572,98.4
+filled,"44 St & 2 Ave",23,573,98.4
+filled,"Bedford Park Blvd & Paul Ave",23,574,98.5
+filled,"Bergen St & Mother Gaston Blvd",23,575,98.5
+filled,"Broadway & 49 St",23,576,98.5
+filled,"Brook Ave & E 141 St",23,577,98.5
+filled,"Fort Hamilton Pkwy & 92 St",23,578,98.5
+filled,"Marble Hill Ave & W 225 St",23,579,98.5
+filled,"Pacific St & Utica Ave",23,580,98.5
+filled,"Schenectady Ave & Pacific St",23,581,98.6
+filled,"Southern Blvd & E 149 St",23,582,98.6
+filled,"10 Ave & W 204 St",22,583,98.6
+filled,"35 St & 23 Ave",22,584,98.6
+filled,"Halsey St & Broadway",22,585,98.6
+filled,"Home St & Westchester Ave",22,586,98.6
+filled,"Isham St & Broadway",22,587,98.6
+filled,"Winthrop St & Albany Ave",22,588,98.6
+filled,"24 Ave & 29 St",21,589,98.7
+filled,"52 St & 1 Ave",21,590,98.7
+filled,"63 St & 59 Dr",21,591,98.7
+filled,"Albemarle Rd & McDonald Ave",21,592,98.7
+filled,"E 106 St & Lexington Ave",21,593,98.7
+filled,"Grand Concourse & E 192 St",21,594,98.7
+filled,"Lenox Ave & W 144 St",21,595,98.7
+filled,"Morgan HCT Charging",21,596,98.7
+filled,"Nostrand Ave & Flushing Ave",21,597,98.8
+filled,"Queens Blvd S & Yellowstone Blvd",21,598,98.8
+filled,"River Ave & E 153 St",21,599,98.8
+filled,"Union St & Bedford Ave",21,600,98.8
+filled,"W 218 St & Broadway",21,601,98.8
+filled,"W 42 St & 8 Ave",21,602,98.8
+filled,"Bushwick Ave & Furman Ave",20,603,98.8
+filled,"Dyckman St & Staff St",20,604,98.8
+filled,"Forsyth St & Canal St",20,605,98.9
+filled,"Goulden Ave & W 197 St",20,606,98.9
+filled,"Jerome Ave & W 193 St",20,607,98.9
+filled,"50 St & Northern Blvd",19,608,98.9
+filled,"6 Ave & 60 St",19,609,98.9
+filled,"6 St & 7 Ave",19,610,98.9
+filled,"7 Ave & 62 St",19,611,98.9
+filled,"Church Ave & McDonald Ave",19,612,98.9
+filled,"E 34 St & Linden Blvd",19,613,99.0
+filled,"Jerome Ave & Bainbridge Ave",19,614,99.0
+filled,"Metropolitan Ave & 65 Ln",19,615,99.0
+filled,"Prospect Ave & Greenwood Ave",19,616,99.0
+filled,"104 St & 38 Ave",18,617,99.0
+filled,"5 Ave & W 126 St",18,618,99.0
+filled,"Broadway & W 192 St",18,619,99.0
+filled,"Eastern Pkwy & St Marks Ave",18,620,99.0
+filled,"Edgecombe Ave & W 167 St",18,621,99.0
+filled,"Henry St & Middagh St",18,622,99.1
+filled,"Jerome Ave & E Mosholu Pkwy S",18,623,99.1
+filled,"Ralph Ave & Fulton St",18,624,99.1
+filled,"University Ave & Morton Pl",18,625,99.1
+filled,"29 St & 5 Ave",17,626,99.1
+filled,"Lincoln Rd & Ocean Ave",17,627,99.1
+filled,"Riverdale Ave & W 254 St",17,628,99.1
+filled,"Riverdale Ave & W 261 St",17,629,99.1
+filled,"Webster Ave & Ford St",17,630,99.1
+filled,"Woodhaven Blvd & Hoffman Dr",17,631,99.1
+filled,"Woodside Ave & 60 St",17,632,99.2
+filled,"37 Ave & 113 St",16,633,99.2
+filled,"58 St & 56 Dr",16,634,99.2
+filled,"Ditmas Ave & McDonald Ave",16,635,99.2
+filled,"E 149 St & Jackson Ave",16,636,99.2
+filled,"E 163 St & Tiffany St",16,637,99.2
+filled,"E Tremont Ave & Jerome Ave",16,638,99.2
+filled,"Marcy Ave & Lynch St",16,639,99.2
+filled,"University Ave & W Burnside Ave",16,640,99.2
+filled,"37 St & 13 Ave",15,641,99.2
+filled,"71 St & 37 Ave",15,642,99.3
+filled,"Broadway & Van Cortlandt Park S",15,643,99.3
+filled,"Broadway & W 133 St",15,644,99.3
+filled,"E 181 St & Bathgate Ave",15,645,99.3
+filled,"Grand Ave & 58 Ave",15,646,99.3
+filled,"W 238 St & Tibbett Ave",15,647,99.3
+filled,"53 St & Flushing Ave",14,648,99.3
+filled,"Amsterdam Ave & W 183 St",14,649,99.3
+filled,"Naples Terrace & Godwin Terrace",14,650,99.3
+filled,"Paul Ave & W 205 St",14,651,99.3
+filled,"W 231 St & Tibbett Ave",14,652,99.3
+filled,"34 Ave & 38 St",13,653,99.3
+filled,"82 St & Broadway",13,654,99.4
+filled,"Broadway & W 165 St",13,655,99.4
+filled,"E 174 St & Longfellow Ave",13,656,99.4
+filled,"E 189 St & Bathgate Ave",13,657,99.4
+filled,"E 204 St & Webster Ave",13,658,99.4
+filled,"Fieldston Rd & Mosholu Ave",13,659,99.4
+filled,"Lexington Ave & E 120 St",13,660,99.4
+filled,"Wadsworth Ave & W 179 St",13,661,99.4
+filled,"Washington Ave & E 174 St",13,662,99.4
+filled,"51 Ave & Junction Blvd",12,663,99.4
+filled,"68 St & 4 Ave",12,664,99.4
+filled,"75 St & 35 Ave",12,665,99.4
+filled,"Broadway & Kosciuszko St",12,666,99.4
+filled,"Gerard Ave & E 146 St",12,667,99.5
+filled,"Queens Blvd N & 78 Ave",12,668,99.5
+filled,"Vernon Blvd & 10 St",12,669,99.5
+filled,"15 Ave & 37 St",11,670,99.5
+filled,"3 Ave & 17 St",11,671,99.5
+filled,"62 St & 34 Ave",11,672,99.5
+filled,"79 St & Roosevelt Ave",11,673,99.5
+filled,"Bronx Park S & Bryant Ave",11,674,99.5
+filled,"Columbia Heights & Cranberry St",11,675,99.5
+filled,"E 157 St & River Ave",11,676,99.5
+filled,"Flatbush Ave & Eastern Pkwy",11,677,99.5
+filled,"Fort Hamilton Pkwy & 95 St",11,678,99.5
+filled,"Lexington Ave & E 111 St",11,679,99.5
+filled,"Metropolitan Ave & Flushing Ave",11,680,99.5
+filled,"Shore Blvd & Astoria Park",11,681,99.6
+filled,"W 19 St & 11 Ave",11,682,99.6
+filled,"48 St & 2 Ave",10,683,99.6
+filled,"Bergen St & Smith St",10,684,99.6
+filled,"Broadway & W 220 St",10,685,99.6
+filled,"Irving Ave & Jefferson St",10,686,99.6
+filled,"Jerome Ave & E 181 St",10,687,99.6
+filled,"Madison Ave & E 82 St",10,688,99.6
+filled,"Madison St & Forest Ave",10,689,99.6
+filled,"State St & Smith St",10,690,99.6
+filled,"Winthrop St & Schenectady Ave",10,691,99.6
+filled,"112 St & 67 Rd",9,692,99.6
+filled,"83 St & Narrows Ave",9,693,99.6
+filled,"9 Ave & W 204 St",9,694,99.6
+filled,"Boston Rd & West Farms Rd",9,695,99.6
+filled,"Fairmount Pl & Prospect Ave",9,696,99.6
+filled,"Flatbush Ave & Ocean Ave",9,697,99.6
+filled,"Goulden Ave & W 205 St",9,698,99.6
+filled,"Myrtle Ave & Marcy Ave",9,699,99.7
+filled,"Pier 40 X2",9,700,99.7
+filled,"Somers St & Broadway",9,701,99.7
+filled,"Van Cortlandt Park S & Dickinson Ave",9,702,99.7
+filled,"3 Ave & E 174 St",8,703,99.7
+filled,"41 St & 4 Ave",8,704,99.7
+filled,"44 St & 3 Ave",8,705,99.7
+filled,"62 Ave & Queens Blvd",8,706,99.7
+filled,"79 St & 37 Ave",8,707,99.7
+filled,"Beverley Rd & E 49 St",8,708,99.7
+filled,"E 141 St & Jackson Ave",8,709,99.7
+filled,"Garrison Ave & Manida St",8,710,99.7
+filled,"Hoe Ave & Jennings St",8,711,99.7
+filled,"Lafayette St & Astor Pl",8,712,99.7
+filled,"St Nicholas Ave & W 150 St",8,713,99.7
+filled,"W 230 St & Marble Hill Ave",8,714,99.7
+filled,"3 Ave & 77 St",7,715,99.7
+filled,"3 Ave & E 172 St",7,716,99.7
+filled,"4 Ave & 81 St",7,717,99.7
+filled,"62 Dr & 97 St",7,718,99.7
+filled,"73 St & 25 Ave",7,719,99.8
+filled,"Bailey Ave & W 238 St",7,720,99.8
+filled,"Bergen Ave & E 152 St",7,721,99.8
+filled,"Bergen St & Troy Ave",7,722,99.8
+filled,"Decatur Ave & Bedford Park Blvd",7,723,99.8
+filled,"E 138 St & Cypress Ave",7,724,99.8
+filled,"Grand Concourse & E Mosholu Pkwy S",7,725,99.8
+filled,"Harlem River Dr & W 155 St",7,726,99.8
+filled,"Jerome Ave & E 164 St",7,727,99.8
+filled,"Old Broadway & W 133 St",7,728,99.8
+filled,"100 St & Northern Blvd",6,729,99.8
+filled,"37 Ave & 106 St",6,730,99.8
+filled,"41 St & 3 Ave",6,731,99.8
+filled,"62 Dr & 97 Pl",6,732,99.8
+filled,"65 St & 35 Ave",6,733,99.8
+filled,"Amsterdam Ave & W 156 St",6,734,99.8
+filled,"Bailey Ave & W 234 St",6,735,99.8
+filled,"Broadway & W 251 St",6,736,99.8
+filled,"Dawson St & Intervale Ave",6,737,99.8
+filled,"Dyckman St & 10 Ave",6,738,99.8
+filled,"E Gun Hill Rd & Tryon Ave",6,739,99.8
+filled,"Freeman St & Southern Blvd",6,740,99.8
+filled,"Grand Concourse & E 175 St",6,741,99.8
+filled,"Hunts Point Ave & Bryant Ave",6,742,99.8
+filled,"Madison St & Cypress Ave",6,743,99.8
+filled,"Prospect Park W & 20 St",6,744,99.8
+filled,"Union Ave & Wallabout St",6,745,99.9
+filled,"21 St & 36 Ave",5,746,99.9
+filled,"39 St & Queens Blvd",5,747,99.9
+filled,"4 Ave & 85 St",5,748,99.9
+filled,"60 Ave & Junction Blvd",5,749,99.9
+filled,"75 St & Northern Blvd",5,750,99.9
+filled,"84 St & 3 Ave",5,751,99.9
+filled,"Caton Ave & St. Pauls Pl",5,752,99.9
+filled,"Echo Pl & Grand Concourse",5,753,99.9
+filled,"National St & 45 Ave",5,754,99.9
+filled,"Riverdale Ave & W 258 St",5,755,99.9
+filled,"Shop Morgan",5,756,99.9
+filled,"Townsend Ave & E 175 St",5,757,99.9
+filled,"W 129 St & Convent Ave",5,758,99.9
+filled,"W 145 St & Amsterdam Ave",5,759,99.9
+filled,"110 St & 68 Ave",4,760,99.9
+filled,"3 Ave & E 109 St",4,761,99.9
+filled,"5 Ave & 88 St",4,762,99.9
+filled,"55 Ave & 97 Pl",4,763,99.9
+filled,"88 St & Astoria Blvd",4,764,99.9
+filled,"99 St & 38 Ave",4,765,99.9
+filled,"Adam Clayton Powell Blvd & W 126 St",4,766,99.9
+filled,"Boston Rd & E 178 St",4,767,99.9
+filled,"Clarkson Ave & Utica Ave",4,768,99.9
+filled,"Dyckman St & Henshaw St",4,769,99.9
+filled,"Park Ave & E Tremont Ave",4,770,99.9
+filled,"Queens Blvd N & 72 Rd",4,771,99.9
+filled,"Southern Blvd & Xavier Way",4,772,99.9
+filled,"Vyse Ave & Boston Rd",4,773,99.9
+filled,"20 Ave & 42 St",3,774,99.9
+filled,"4 Ave & 76 St",3,775,99.9
+filled,"40 Ave & Crescent St",3,776,99.9
+filled,"5 Ave & E 87 St",3,777,99.9
+filled,"63 St & Borden Ave",3,778,99.9
+filled,"Austin St & 76 Ave",3,779,99.9
+filled,"Bainbridge Ave & E 211 St",3,780,99.9
+filled,"Church Ave & Story St",3,781,99.9
+filled,"Cypress Ave & George St",3,782,99.9
+filled,"Devoe St & Lorimer St",3,783,99.9
+filled,"E 174 St & Walton Ave",3,784,99.9
+filled,"E 48 St & Tilden Ave",3,785,99.9
+filled,"Freeman St & Reverend James A Polite Ave",3,786,99.9
+filled,"Marcy Ave & Rutledge St",3,787,100.0
+filled,"Park Pl & Thomas S. Boyland St",3,788,100.0
+filled,"Paul Ave & Mosholu Pkwy",3,789,100.0
+filled,"Reservoir Oval E & Bainbridge Ave",3,790,100.0
+filled,"St Marks Ave & Thomas S. Boyland St",3,791,100.0
+filled,"University Ave & Brandt Pl",3,792,100.0
+filled,"Van Cleef St & 108 St",3,793,100.0
+filled,"W 147 St & Adam Clayton Powell Blvd",3,794,100.0
+filled,"Walton Ave & E 171 St",3,795,100.0
+filled,"Wards Meadow Comfort Station",3,796,100.0
+filled,"Webster Ave & E 166 St",3,797,100.0
+filled,"108 St & 39 Ave",2,798,100.0
+filled,"4 Ave & 94 St",2,799,100.0
+filled,"9 Ave & W 219 St",2,800,100.0
+filled,"Bailey Ave & W 193 St",2,801,100.0
+filled,"Colonial Rd & 83 St",2,802,100.0
+filled,"Degraw St & 3 Ave",2,803,100.0
+filled,"Ditmars Blvd & 31 Dr",2,804,100.0
+filled,"Gerard Ave & E 164 St",2,805,100.0
+filled,"Rockaway Pkwy & Winthrop St",2,806,100.0
+filled,"Seneca Ave & Irvine St",2,807,100.0
+filled,"Somers St & Rockaway Ave",2,808,100.0
+filled,"Union Ave & N 12 St",2,809,100.0
+filled,"W 204 St & Nagle Ave",2,810,100.0
+filled,"W Tremont Ave & Montgomery Ave",2,811,100.0
+filled,"Wadsworth Ave & W 175 St",2,812,100.0
+filled,"55 Ave & 90 St",1,813,100.0
+filled,"72 St & 41 Ave",1,814,100.0
+filled,"78 Ave & Queens Blvd S",1,815,100.0
+filled,"81 St & 24 Ave",1,816,100.0
+filled,"Academy St & Nagle Ave",1,817,100.0
+filled,"Audubon Ave & W 192 St",1,818,100.0
+filled,"Broadway & Lakeview Pl",1,819,100.0
+filled,"Dean St & Rockaway Ave",1,820,100.0
+filled,"Ditmars Blvd & 79 St",1,821,100.0
+filled,"E 134 St & Walnut Ave",1,822,100.0
+filled,"Fulton St & Williams Ave",1,823,100.0
+filled,"Irving Ave & Halsey St",1,824,100.0
+filled,"Jerome Ave & W 177 St",1,825,100.0
+filled,"Page Pl & Grand Ave",1,826,100.0
+filled,"Queens Blvd S & 65 Rd",1,827,100.0
+filled,"River Ave & McClellan St",1,828,100.0
+filled,"Southern Blvd & Tiffany St",1,829,100.0
+filled,"W 192 St & University Ave",1,830,100.0
+filled,"W 204 St & Vermilyea Ave",1,831,100.0
+filled,"West Farms Rd & Boone Ave",1,832,100.0
