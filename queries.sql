@@ -1,7 +1,11 @@
 -- NYC Citi Bike, July 2026: weekday morning rebalancing analysis
--- Run: sqlite3 bikeshare.db < queries.sql  (after downloading the July 2026 files into data/)
+-- Needs SQLite 3.39+ (for FULL JOIN).
+-- Usage: put the five July 2026 trip CSVs in data/, then run:
+--   sqlite3 bikeshare.db < queries.sql
+-- Also writes station_flow.csv and pareto.csv to the current folder.
 
-CREATE TABLE IF NOT EXISTS trips (
+DROP TABLE IF EXISTS trips;
+CREATE TABLE trips (
   ride_id TEXT, rideable_type TEXT, started_at TEXT, ended_at TEXT,
   start_station_name TEXT, start_station_id TEXT,
   end_station_name TEXT, end_station_id TEXT,
@@ -15,8 +19,10 @@ CREATE TABLE IF NOT EXISTS trips (
 .import --skip 1 data/202607-citibike-tripdata_4.csv trips
 .import --skip 1 data/202607-citibike-tripdata_5.csv trips
 .mode column
+.headers on
 
--- Clean: drop rides before July 1 and rides with a missing station
+-- Clean: drop rides that started before July 1 and rides missing a station name.
+-- day_type is based on the date the ride started.
 DROP TABLE IF EXISTS clean;
 CREATE TABLE clean AS
 SELECT ride_id, rideable_type, member_casual,
@@ -30,7 +36,7 @@ FROM trips
 WHERE started_at >= '2026-07-01'
   AND start_station_name <> '' AND end_station_name <> '';
 
--- Net flow per station, weekday mornings (7-10am)
+-- Net flow per station, weekday mornings (7:00-9:59am): arrivals minus departures
 DROP TABLE IF EXISTS flow_am;
 CREATE TABLE flow_am AS
 WITH dep AS (
@@ -45,7 +51,7 @@ SELECT COALESCE(d.station, a.station) AS station,
        COALESCE(a.arrivals,0) - COALESCE(d.departures,0) AS net_arrivals
 FROM dep d FULL JOIN arr a ON d.station = a.station;
 
--- Net flow per station, weekday evenings (4-7pm)
+-- Net flow per station, weekday evenings (4:00-6:59pm)
 DROP TABLE IF EXISTS flow_pm;
 CREATE TABLE flow_pm AS
 WITH dep AS (
@@ -60,7 +66,7 @@ SELECT COALESCE(d.station, a.station) AS station,
        COALESCE(a.arrivals,0) - COALESCE(d.departures,0) AS net_arrivals
 FROM dep d FULL JOIN arr a ON d.station = a.station;
 
--- Station coordinates and combined table used for the dashboard
+-- Station coordinates (stations are identified by name)
 DROP TABLE IF EXISTS coords;
 CREATE TABLE coords AS
 SELECT start_station_name AS station, AVG(start_lat) AS lat, AVG(start_lng) AS lng
@@ -76,10 +82,14 @@ FROM coords c
 LEFT JOIN flow_am a ON a.station = c.station
 LEFT JOIN flow_pm p ON p.station = c.station;
 
--- Headline numbers: stations with a 300+ morning imbalance
+-- Headline numbers (stations with a 300+ net morning imbalance over the month)
 SELECT SUM(am_net <= -300) AS drained_stations,
        SUM(am_net >= 300)  AS filled_stations,
-       COUNT(*) AS total_stations FROM station_flow;
+       COUNT(*) AS total_stations,
+       -SUM(CASE WHEN am_net <= -300 THEN am_net END) AS drained_bikes_month,
+       SUM(CASE WHEN am_net >= 300 THEN am_net END)   AS filled_bikes_month,
+       (SELECT COUNT(DISTINCT ride_date) FROM clean WHERE day_type = 'weekday') AS weekdays
+FROM station_flow;
 
 -- Concentration: stations needed to cover 25 / 50 / 75 percent of each side
 WITH x AS (
@@ -98,3 +108,23 @@ SELECT side,
        MIN(CASE WHEN cum >= 0.75 THEN n END) AS stations_for_75pct,
        MAX(n) AS total_stations
 FROM r GROUP BY side;
+
+-- Evening check: the 8 most-drained stations in the morning
+SELECT station, am_net, pm_net FROM station_flow ORDER BY am_net ASC LIMIT 8;
+
+-- Exports used for the dashboard
+.mode csv
+.headers on
+.output station_flow.csv
+SELECT * FROM station_flow ORDER BY station;
+.output pareto.csv
+WITH x AS (
+  SELECT 'drained' AS side, station, -am_net AS bikes FROM station_flow WHERE am_net < 0
+  UNION ALL
+  SELECT 'filled', station, am_net FROM station_flow WHERE am_net > 0)
+SELECT side, station, bikes,
+  ROW_NUMBER() OVER (PARTITION BY side ORDER BY bikes DESC, station) AS station_rank,
+  ROUND(100.0 * SUM(bikes) OVER (PARTITION BY side ORDER BY bikes DESC, station ROWS UNBOUNDED PRECEDING)
+        / SUM(bikes) OVER (PARTITION BY side), 1) AS cumulative_pct
+FROM x ORDER BY side, station_rank;
+.output stdout
