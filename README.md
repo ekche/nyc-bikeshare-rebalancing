@@ -7,6 +7,8 @@ Which Citi Bike stations lose or gain the most bikes during the weekday morning 
 - Roughly 10% of stations on each side account for half of that side's imbalance (79 of 832 filled stations, 164 of 1,447 drained stations).
 - All 8 of the most-drained stations see more arrivals than departures in the evening (4 to 7pm), though the gain is usually smaller than the morning loss.
 
+Interactive dashboard: [Tableau Public](https://public.tableau.com/app/profile/eric.che7474/viz/NYCBikeShareRebalancing/Dashboard1)
+
 Full write-up: [recommendation.md](recommendation.md)
 
 ## Files
